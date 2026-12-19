@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Montaje</title>
+<style>html,body{margin:0;background:#000;overflow:hidden}#s{display:block}</style></head><body>
+<svg id="s" xmlns="http://www.w3.org/2000/svg"></svg>
+<svg width="0" height="0" style="position:absolute"><defs id="imagenes"></defs></svg>
+<script src="base.js"></script><script src="plantillas.js"></script>
+<script>
+const norm = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 ]/g, '').trim();
+let TL = [], SUB = null, SVG = document.getElementById('s');
+async function preparar(m) { // m = montaje.json: {W, H, tema, medidas, planos, vertical, gancho}
+  AN = m.W; AL = m.H; V = AL > AN; TEMA = m.tema; C = m.tema.colores; MED = m.medidas;
+  SVG.setAttribute('viewBox', `0 0 ${AN} ${AL}`); SVG.style.width = AN + 'px'; SVG.style.height = AL + 'px';
+  const f = new FontFace(TEMA.fuente, `url("${TEMA.fuente_url}")`, { weight: TEMA.fuente_pesos || '100 900' });
+  document.fonts.add(await f.load());
+  TL = m.planos.map((p, k) => {
+    const pal = p.palabras.map(w => ({ ...w, n: norm(w.w) })), ev = [], d = p.e - p.s, bg = p.plano === 'mapa' ? '#1b2644' : C[p.fondo] || p.fondo; // sobre un mapa, letras blancas con borde
+    const W = fr => { const q = norm(fr).split(/\s+/); for (let i = 0; i <= pal.length - q.length; i++) if (q.every((x, j) => pal[i + j].n === x)) return Math.max(pal[i].s - p.s, 0); throw new Error(`plano ${k + 1}: «${fr}» no está en «${p.t}»`); };
+    _W = W;
+    try {
+      const E = (s, t, v) => s && ev.push({ s, t: p.s + Math.max(t, 0), v });
+      const ro = rotulo(p, d, bg); p._fin = p._gancho ? 560 : ro.fin; // hasta dónde bajan las letras: los dibujos empiezan debajo
+      const r = T[p.plano](p, d, W, E, bg), [D, X] = adornos(p, d, E, bg);
+      if (p.sonido) for (const q of [].concat(p.sonido)) { const [s, t] = parte(q, 0); E(s, t, 0.6); }
+      const capi = p.cap && k > 0 && !V ? capitulo(p.cap) : () => '';
+      return { ...p, d, bg, ev, dib: t => r.dib(t) + D.map(x => x(t)).join(''), tex: t => (r.tex ? r.tex(t) : '') + (p._gancho ? '' : ro(t)) + X.map(x => x(t)).join('') + capi(t) };
+    } catch (e) { throw new Error(`plano ${k + 1} (${p.plano}): ${e.message}`); }
+  });
+  if (V) { const s = subtitulos(m.planos.filter(p => p.plano !== 'cita').flatMap(p => p.palabras)) /* la cita ya se lee entera */, b = m.gancho ? banda(m.gancho, m.gancho_dura) : () => ''; SUB = t => s(t) + b(t); }
+  return TL.map(p => ({ plano: p.plano, s: p.s, e: p.e, ev: p.ev }));
+}
+async function cargar(desde, hasta) { // solo las imágenes que hacen falta en este tramo
+  const ks = [...new Set(TL.filter(p => p.e > desde && p.s < hasta).flatMap(p => p._usa))];
+  document.getElementById('imagenes').innerHTML = ks.map(k => `<image id="im-${k.replace(/[^\w]/g, '_')}" href="${MED[k].src}" width="${MED[k].w}" height="${MED[k].h}"/>`).join('');
+  await Promise.all(ks.map(k => { const i = new Image(); i.src = MED[k].src; return i.decode().catch(() => { throw new Error('no se pudo abrir ' + MED[k].src); }); }));
+}
+function seek(t) {
+  const p = TL.find(q => t < q.e) || TL[TL.length - 1], u = Math.min(t - p.s, p.d);
+  const semilla = Math.floor(t * 7) % 5 + 1; // el trazo «respira» como dibujado a mano
+  const golpe = V && t < 0.5 ? 1 + 0.16 * Math.pow(1 - t / 0.5, 3) : 1; // los shorts arrancan con un golpe de cámara
+  SVG.innerHTML = `<defs><filter id="mano" filterUnits="userSpaceOnUse" x="0" y="0" width="${AN}" height="${AL}"><feTurbulence type="fractalNoise" baseFrequency="0.014" numOctaves="2" seed="${semilla}" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6" xChannelSelector="R" yChannelSelector="G"/></filter></defs>
+    <rect width="${AN}" height="${AL}" fill="${p.bg}"/><g filter="url(#mano)"><g transform="translate(${AN / 2} ${AL / 2}) scale(${golpe}) translate(${-AN / 2} ${-AL / 2})">${p.dib(u)}</g></g><g>${p.tex(u)}</g>${SUB ? SUB(t) : ''}`;
+}
+</script></body></html>

@@ -1,0 +1,49 @@
+# Guion de muestra que «escribe» el Claude de mentira: duración «muestra» (120-160 palabras) y un short.
+titulo: "El mapa que mostraba una CASA que nunca existió"
+descripcion: |-
+  Un mapa del gobierno mostraba una casa junto al río, pero allí nunca vivió nadie.
+  ¿Quién la puso ahí?
+etiquetas: [mapas, cartografia, misterios, historia, casa fantasma]
+miniatura:
+  texto: ["UNA CASA", "QUE NO EXISTÍA"]
+  acento: "EN EL MAPA"
+  fondo: "a flat cartoon green valley with a blue river and an old paper map floating in the sky"
+  personajes: []
+dibujos:
+  casa: {p: "a small white house with a red roof on a green hill, empty scene without people", tipo: escena}
+  rio: {p: "a small blue river with green banks and tall grass, empty scene without people"}
+largo:
+  - {t: "En mil novecientos treinta, un mapa del gobierno mostró una casa junto al río.", im: casa, titulo: "UNA CASA EN EL MAPA @una casa", cap: "La casa"}
+  - {t: "El problema es que en ese lugar nunca vivió nadie.", im: rio, titulo: "¿QUIÉN LA DIBUJÓ? @nunca vivió nadie", misterio: abre}
+  - {t: "Los topógrafos midieron la orilla tres veces aquel verano.", plano: cuenta, a: 3}
+  - {t: "Cada vez, la casa aparecía en el mismo punto exacto.", plano: mapa, centro: [-74, 4], ancho: 20}
+  - {t: "Pero cuando un inspector fue a buscarla, encontró solo pasto.", im: rio, titulo: "SOLO *PASTO*"}
+  - {t: "Nadie del pueblo recordaba una casa en esa orilla.", plano: fichas, fichas: ["0 VECINOS"]}
+  - {t: "Entonces, ¿quién dibujó una casa que no existía?", im: casa, titulo: "¿QUIÉN LA DIBUJÓ?", misterio: recuerda}
+  - {t: "Los mapas de esa época se copiaban a mano, línea por línea.", im: casa, titulo: "COPIADOS A MANO", cap: "Los copistas"}
+  - {t: "Un copista podía equivocarse, pero no inventar un edificio entero.", im: rio, titulo: "¿UN ERROR?"}
+  - {t: "Y el error se repitió en cuatro mapas distintos.", plano: cuenta, a: 4}
+  - {t: "Así que la pregunta seguía abierta: ¿quién puso esa casa ahí?", im: casa, titulo: "¿QUIÉN LA DIBUJÓ?", misterio: recuerda}
+  - {t: "Años después apareció una carta del primer cartógrafo del país.", im: rio, titulo: "UNA CARTA", cap: "La carta"}
+  - {t: "La casa era falsa: una trampa para atrapar a quien copiara su mapa.", im: casa, titulo: "UNA *TRAMPA*", misterio: responde}
+  - {t: "Y el que copió fue el propio gobierno.", im: casa, titulo: "LO COPIÓ EL GOBIERNO"}
+shorts:
+  - titulo: "Un mapa mostraba una CASA que nunca existió #historia"
+    descripcion: "¿Tú habrías descubierto la trampa?"
+    gancho: "UNA CASA FANTASMA"
+    planos:
+      - {t: "Un mapa del gobierno mostraba una casa", im: casa}
+      - {t: "que nunca existió.", im: rio, misterio: abre}
+      - {t: "Los topógrafos la midieron tres veces junto al río.", plano: cuenta, a: 3}
+      - {t: "Siempre en el mismo punto.", plano: mapa, centro: [-74, 4], ancho: 20}
+      - {t: "Pero allí solo había pasto.", im: rio, titulo: "SOLO PASTO"}
+      - {t: "Ningún vecino recordaba esa casa.", plano: fichas, fichas: ["0 VECINOS"]}
+      - {t: "Tampoco había ruinas ni cimientos.", im: rio, titulo: "SIN RUINAS"}
+      - {t: "Los mapas se copiaban a mano,", im: casa}
+      - {t: "y un copista puede equivocarse.", im: rio}
+      - {t: "Pero no inventar un edificio entero", im: casa}
+      - {t: "en cuatro mapas distintos.", plano: cuenta, a: 4}
+      - {t: "Años después apareció una carta del cartógrafo.", im: rio, titulo: "UNA CARTA"}
+      - {t: "La casa era una trampa para descubrir quién copiaba su mapa.", im: casa, titulo: "UNA TRAMPA", misterio: responde}
+      - {t: "Y así el gobierno publicó", im: rio}
+      - {t: "una casa que nunca existió.", im: casa}

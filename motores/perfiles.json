@@ -1,0 +1,197 @@
+{
+ "_nota": "Archivos de cada nivel. Las sumas son las de Hugging Face (LFS); las de «completa/nvidia» se comprobaron contra un ComfyUI que ya las tenía.",
+ "fuentes": {
+  "black-forest-labs/FLUX.2-klein-4b-fp8": "Apache 2.0",
+  "Comfy-Org/Flux-2-Klein-4B": "Apache 2.0",
+  "unsloth/FLUX.2-klein-4B-GGUF": "Apache 2.0 (GGUF de FLUX.2 klein 4B)",
+  "unsloth/Qwen3-4B-GGUF": "Apache 2.0 (GGUF de Qwen3 4B, el codificador de texto de klein)"
+ },
+ "dibujos": {
+  "completa": {
+   "nvidia": [
+    {
+     "carpeta": "diffusion_models",
+     "nombre": "flux-2-klein-4b-fp8.safetensors",
+     "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4b-fp8/resolve/5b4408e59397a4a37ccb46afe426d8ed86379441/flux-2-klein-4b-fp8.safetensors",
+     "bytes": 4070624520,
+     "sha256": "97ed34fe0567e436200f2faee3939b88f2b5d99f8af2a4dc16532c4245c0ccb6"
+    },
+    {
+     "carpeta": "text_encoders",
+     "nombre": "qwen_3_4b_fp4_flux2.safetensors",
+     "url": "https://huggingface.co/Comfy-Org/Flux-2-Klein-4B/resolve/5b3abca5c0dc1ecd4eaf3340868d09063fc1c965/split_files/text_encoders/qwen_3_4b_fp4_flux2.safetensors",
+     "bytes": 3848213998,
+     "sha256": "3eab03a77adb0ee5304a4e677d5c10ac22f9049c1d7c894adca4f8bb39206ca8"
+    },
+    {
+     "carpeta": "vae",
+     "nombre": "flux2-vae.safetensors",
+     "url": "https://huggingface.co/Comfy-Org/Flux-2-Klein-4B/resolve/5b3abca5c0dc1ecd4eaf3340868d09063fc1c965/split_files/vae/flux2-vae.safetensors",
+     "bytes": 336211292,
+     "sha256": "868fe7b343cc8f3a19dbcfcafbc3d5f888802be3f89bd81b65b3621a066ce8f3"
+    }
+   ],
+   "amd": [
+    {
+     "carpeta": "diffusion_models",
+     "nombre": "flux-2-klein-4b-Q8_0.gguf",
+     "url": "https://huggingface.co/unsloth/FLUX.2-klein-4B-GGUF/resolve/a09d5bb51ac4000ccd9643d10e9db3ed14200508/flux-2-klein-4b-Q8_0.gguf",
+     "bytes": 4300644928,
+     "sha256": "24a812e8f9b640e21c784164ea48571d8017ca22873696f4badeeabb006d509c"
+    },
+    {
+     "carpeta": "text_encoders",
+     "nombre": "Qwen3-4B-Q4_K_M.gguf",
+     "url": "https://huggingface.co/unsloth/Qwen3-4B-GGUF/resolve/22c9fc8a8c7700b76a1789366280a6a5a1ad1120/Qwen3-4B-Q4_K_M.gguf",
+     "bytes": 2497281312,
+     "sha256": "f6f851777709861056efcdad3af01da38b31223a3ba26e61a4f8bf3a2195813a"
+    },
+    {
+     "carpeta": "vae",
+     "nombre": "flux2-vae.safetensors",
+     "url": "https://huggingface.co/Comfy-Org/Flux-2-Klein-4B/resolve/5b3abca5c0dc1ecd4eaf3340868d09063fc1c965/split_files/vae/flux2-vae.safetensors",
+     "bytes": 336211292,
+     "sha256": "868fe7b343cc8f3a19dbcfcafbc3d5f888802be3f89bd81b65b3621a066ce8f3"
+    }
+   ]
+  },
+  "media": {
+   "nvidia": [
+    {
+     "carpeta": "diffusion_models",
+     "nombre": "flux-2-klein-4b-Q5_K_M.gguf",
+     "url": "https://huggingface.co/unsloth/FLUX.2-klein-4B-GGUF/resolve/a09d5bb51ac4000ccd9643d10e9db3ed14200508/flux-2-klein-4b-Q5_K_M.gguf",
+     "bytes": 3073368640,
+     "sha256": "58c01c75fee2272eadb127f53e26dd05a5a8e7f812e37c36fa44603301f91e54"
+    },
+    {
+     "carpeta": "text_encoders",
+     "nombre": "Qwen3-4B-Q4_K_M.gguf",
+     "url": "https://huggingface.co/unsloth/Qwen3-4B-GGUF/resolve/22c9fc8a8c7700b76a1789366280a6a5a1ad1120/Qwen3-4B-Q4_K_M.gguf",
+     "bytes": 2497281312,
+     "sha256": "f6f851777709861056efcdad3af01da38b31223a3ba26e61a4f8bf3a2195813a"
+    },
+    {
+     "carpeta": "vae",
+     "nombre": "flux2-vae.safetensors",
+     "url": "https://huggingface.co/Comfy-Org/Flux-2-Klein-4B/resolve/5b3abca5c0dc1ecd4eaf3340868d09063fc1c965/split_files/vae/flux2-vae.safetensors",
+     "bytes": 336211292,
+     "sha256": "868fe7b343cc8f3a19dbcfcafbc3d5f888802be3f89bd81b65b3621a066ce8f3"
+    }
+   ],
+   "amd": [
+    {
+     "carpeta": "diffusion_models",
+     "nombre": "flux-2-klein-4b-Q5_K_M.gguf",
+     "url": "https://huggingface.co/unsloth/FLUX.2-klein-4B-GGUF/resolve/a09d5bb51ac4000ccd9643d10e9db3ed14200508/flux-2-klein-4b-Q5_K_M.gguf",
+     "bytes": 3073368640,
+     "sha256": "58c01c75fee2272eadb127f53e26dd05a5a8e7f812e37c36fa44603301f91e54"
+    },
+    {
+     "carpeta": "text_encoders",
+     "nombre": "Qwen3-4B-Q4_K_M.gguf",
+     "url": "https://huggingface.co/unsloth/Qwen3-4B-GGUF/resolve/22c9fc8a8c7700b76a1789366280a6a5a1ad1120/Qwen3-4B-Q4_K_M.gguf",
+     "bytes": 2497281312,
+     "sha256": "f6f851777709861056efcdad3af01da38b31223a3ba26e61a4f8bf3a2195813a"
+    },
+    {
+     "carpeta": "vae",
+     "nombre": "flux2-vae.safetensors",
+     "url": "https://huggingface.co/Comfy-Org/Flux-2-Klein-4B/resolve/5b3abca5c0dc1ecd4eaf3340868d09063fc1c965/split_files/vae/flux2-vae.safetensors",
+     "bytes": 336211292,
+     "sha256": "868fe7b343cc8f3a19dbcfcafbc3d5f888802be3f89bd81b65b3621a066ce8f3"
+    }
+   ]
+  },
+  "liviana": {
+   "nvidia": [
+    {
+     "carpeta": "diffusion_models",
+     "nombre": "flux-2-klein-4b-Q3_K_M.gguf",
+     "url": "https://huggingface.co/unsloth/FLUX.2-klein-4B-GGUF/resolve/a09d5bb51ac4000ccd9643d10e9db3ed14200508/flux-2-klein-4b-Q3_K_M.gguf",
+     "bytes": 2124489280,
+     "sha256": "0f27104f7b5842b7bfd5909645c60208cbb6b8d43f5d65f58b085f45ed18c9e1"
+    },
+    {
+     "carpeta": "text_encoders",
+     "nombre": "Qwen3-4B-Q4_K_M.gguf",
+     "url": "https://huggingface.co/unsloth/Qwen3-4B-GGUF/resolve/22c9fc8a8c7700b76a1789366280a6a5a1ad1120/Qwen3-4B-Q4_K_M.gguf",
+     "bytes": 2497281312,
+     "sha256": "f6f851777709861056efcdad3af01da38b31223a3ba26e61a4f8bf3a2195813a"
+    },
+    {
+     "carpeta": "vae",
+     "nombre": "flux2-vae.safetensors",
+     "url": "https://huggingface.co/Comfy-Org/Flux-2-Klein-4B/resolve/5b3abca5c0dc1ecd4eaf3340868d09063fc1c965/split_files/vae/flux2-vae.safetensors",
+     "bytes": 336211292,
+     "sha256": "868fe7b343cc8f3a19dbcfcafbc3d5f888802be3f89bd81b65b3621a066ce8f3"
+    }
+   ],
+   "amd": [
+    {
+     "carpeta": "diffusion_models",
+     "nombre": "flux-2-klein-4b-Q3_K_M.gguf",
+     "url": "https://huggingface.co/unsloth/FLUX.2-klein-4B-GGUF/resolve/a09d5bb51ac4000ccd9643d10e9db3ed14200508/flux-2-klein-4b-Q3_K_M.gguf",
+     "bytes": 2124489280,
+     "sha256": "0f27104f7b5842b7bfd5909645c60208cbb6b8d43f5d65f58b085f45ed18c9e1"
+    },
+    {
+     "carpeta": "text_encoders",
+     "nombre": "Qwen3-4B-Q4_K_M.gguf",
+     "url": "https://huggingface.co/unsloth/Qwen3-4B-GGUF/resolve/22c9fc8a8c7700b76a1789366280a6a5a1ad1120/Qwen3-4B-Q4_K_M.gguf",
+     "bytes": 2497281312,
+     "sha256": "f6f851777709861056efcdad3af01da38b31223a3ba26e61a4f8bf3a2195813a"
+    },
+    {
+     "carpeta": "vae",
+     "nombre": "flux2-vae.safetensors",
+     "url": "https://huggingface.co/Comfy-Org/Flux-2-Klein-4B/resolve/5b3abca5c0dc1ecd4eaf3340868d09063fc1c965/split_files/vae/flux2-vae.safetensors",
+     "bytes": 336211292,
+     "sha256": "868fe7b343cc8f3a19dbcfcafbc3d5f888802be3f89bd81b65b3621a066ce8f3"
+    }
+   ]
+  }
+ },
+ "voz": {
+  "grande": {
+   "repo": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+   "revision": "fd4b254389122332181a7c3db7f27e918eec64e3",
+   "bytes": 4544229700
+  },
+  "pequena": {
+   "repo": "Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+   "revision": "5d83992436eae1d760afd27aff78a71d676296fc",
+   "bytes": 2516106051
+  },
+  "extra": [
+   {
+    "repo": "Systran/faster-whisper-small",
+    "revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "bytes": 486215847
+   }
+  ]
+ },
+ "nodo_gguf": {
+  "url": "https://github.com/city96/ComfyUI-GGUF/archive/6ea2651e7df66d7585f6ffee804b20e92fb38b8a.zip",
+  "sha256": "aad273a0b774684285b4496f6edff7e2293bd29d71ef89926d6861bfdf4947ac",
+  "requisitos": [
+   "gguf==0.19.0"
+  ]
+ },
+ "semillas": {
+  "completa": [
+   11,
+   12
+  ],
+  "media": [
+   11,
+   12
+  ],
+  "liviana": [
+   11
+  ]
+ },
+ "tope_dibujos": {
+  "liviana": 15
+ }
+}

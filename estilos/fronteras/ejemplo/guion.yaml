@@ -1,0 +1,277 @@
+# Constantinopla 1453 — largo + short puente (12:00) y short suelto «Cortés no quemó sus naves» (09:00). Motor «explicador».
+# Fuentes de las cifras (conocidas y repetidas en las historias del asedio: Runciman «La caída de Constantinopla», Crowley «1453»):
+#  - asedio del 6-abr al 29-may-1453 = 53 días; Mehmed II nació en 1432 (21 años); defensores ~7.000 (Sfrantzes contó ~4.900 griegos + ~2.000 extranjeros)
+#  - otomanos: 50.000-80.000 según los estudios recientes (las crónicas dan cifras mayores) -> nota en pantalla
+#  - murallas de Teodosio II (413): foso, muro exterior y muro interior de ~12 m de alto y ~5 m de grueso; casi 20 km de muralla sumando tierra y mar
+#  - 1204: los cruzados entraron por las murallas del puerto (Cuerno de Oro)
+#  - Rumeli Hisari (1452) construido en ~4 meses, llamado «Boğazkesen» (corta-estrecho / corta-garganta)
+#  - Orbán: ofreció el cañón al emperador, que no podía pagarle; la gran bombarda ~8 m, bolas de >500 kg, 60 bueyes, ~7 disparos al día
+#  - 20-abr: 4 barcos cristianos rompen el bloqueo; Mehmed mete el caballo en el mar (Ducas, Barbaro)
+#  - 21/22-abr: ~70 barcos pasan por tierra detrás de Gálata (más de 1 km) sobre troncos engrasados; Critóbulo: remeros en sus puestos y velas izadas
+#  - 22-may: eclipse parcial de luna; profecía de la luna creciente (crónicas)
+#  - 29-may: tres oleadas; Giustiniani herido; la Kerkoporta abierta (solo lo cuenta Ducas); el cuerpo de Constantino XI nunca se identificó con certeza
+#  - Cortés 1519: ~500 soldados y 11 barcos; los pilotos dijeron que estaban comidos de broma; los dio «al través» (encallar y hundir) tras quitarles velas,
+#    anclas, clavos y jarcias; con eso Martín López hizo 13 bergantines (1521), que los tlaxcaltecas llevaron en piezas hasta el lago de Texcoco.
+titulo: "Subieron 70 BARCOS por una montaña… y cayó Constantinopla"
+descripcion: |-
+  1453. Una mañana, los defensores de Constantinopla miran su puerto y ven setenta barcos enemigos dentro, al otro lado de la cadena de hierro que nadie había roto. No entraron por el mar: cruzaron una colina. Esta es la historia de cómo siete mil hombres resistieron cincuenta y tres días contra un ejército de unos ochenta mil, y de cómo cayó una muralla que había aguantado mil años.
+
+  En este video: la muralla triple de Teodosio, Mehmed II (el sultán de 21 años), el castillo «que corta la garganta», el cañón gigante de Orbán, la humillación del 20 de abril, los barcos por tierra detrás de Gálata, los túneles bajo la muralla, el eclipse de luna, el último emperador romano y la pequeña puerta que alguien dejó abierta.
+
+  ¿Crees que la ciudad habría resistido con esa puerta cerrada? Te leo en los comentarios.
+
+
+  CAPÍTULOS
+  {CAPITULOS}
+
+  Cifras aproximadas: el tamaño del ejército otomano cambia mucho según la fuente (las crónicas de la época dan cifras mayores; aquí usamos los cálculos recientes). La puerta abierta (Kerkoporta) solo la cuenta el cronista Ducas, y la muerte de Constantino XI tiene varias versiones.
+
+
+  #historia #constantinopla #1453 #imperiobizantino
+etiquetas: [caida de constantinopla, constantinopla 1453, mehmed ii, sitio de constantinopla, barcos por tierra, imperio bizantino, constantino xi, cañon de orban, murallas de teodosio, imperio otomano, historia medieval, documental de historia]
+lista: batallas
+publicar_en: "2026-12-16T12:00:00-05:00"
+miniatura:
+  texto: ["7.000", "VS 80.000"]
+  acento: "LA ÚLTIMA NOCHE"
+  fondo: "a flat cartoon green hill with big wooden medieval sailing ships being dragged over it on logs by oxen, a huge stone city wall with towers and domes in the background, dramatic orange sunset sky"
+  personajes:
+    - "a cartoon young ottoman sultan of twenty-one with a big round white turban with a red jewel, a green kaftan with gold trim and a short brown beard, pointing forward with a confident smirk, full body, human"
+    - "a cartoon byzantine soldier with a steel helmet and a blue tunic holding his head with both hands with a terrified face, full body, human"
+  principal: 1
+personajes:
+  mehmed: "a confident 21 year old Ottoman sultan with a big round white turban with a red jewel and a golden feather, a short brown beard and a green kaftan with golden trim"
+  constantino: "a Byzantine emperor around fifty with a short gray beard, a tall golden crown with red jewels and a long dark red robe with golden trim"
+  orban: "a stocky medieval engineer with a big brown mustache, a brown cap, a gray shirt and a brown leather apron"
+  giustiniani: "a medieval Genoese commander with a short black beard, shining steel plate armor and a red cape"
+  cortes: "a Spanish conquistador captain with a short black beard, a steel morion helmet, a steel breastplate over a dark red doublet and tall brown boots"
+dibujos:
+  # --- de la muestra aprobada (mismo texto = no se vuelven a dibujar) ---
+  defensores: {fondo: beige, p: "Seven medieval Byzantine soldiers with steel helmets, blue tunics, round golden shields and long spears stand together in a small tight group, all facing right, worried scared faces"}
+  ejercito: {fondo: beige, p: "A gigantic endless medieval Ottoman army, hundreds and hundreds of soldiers packed in dense rows getting smaller into the distance, white turbans, red and green kaftans, curved sabers and spears raised, red flags, all facing left, angry faces"}
+  asalto_fallido: {fondo: mostaza, tipo: escena, ref: [h213, a188], p: "A huge stone city wall with battlements fills the bottom of the image. Medieval attackers with ladders fall off the wall and run away scared, broken ladders, defenders with helmets on top of the wall"}
+  mehmed: {fondo: oliva, ref: [a149, a188], p: "Portrait from the waist up of {mehmed}, arms crossed, smirking, looking at the viewer, cut off at the waist by the bottom edge"}
+  barco_monte: {fondo: rojo, ref: [a188], p: "A wooden medieval sailing ship with a white sail balanced on the very top of a rocky green mountain peak"}
+  canon: {fondo: azul, p: "Side view of one extremely long medieval bronze bombard cannon lying horizontally on a low wooden cart with six small wooden wheels, thick bronze rings along the barrel, the mouth points left, no people"}
+  artillero: {fondo: azul, ref: [a149, a188], p: "One single Ottoman gunner standing full body, a big round white turban wrapped around his head, a long red kaftan down to his knees, both hands on his cheeks, amazed open mouth, looking left"}
+  buey: {fondo: mostaza, p: "Side view of one single brown ox standing, facing right, full body, wooden yoke on its neck, no people"}
+  cadena: {fondo: terra, tipo: escena, ref: [a188, h213], p: "A medieval wooden galley with a white sail crashes against a gigantic iron chain that floats across blue sea water between two stone towers, the sailors with white turbans are shocked, blue water fills the bottom of the image"}
+  sacar: {fondo: beige, tipo: escena, p: "Ottoman men with white turbans pull with thick ropes a big wooden medieval galley out of the blue sea onto a sandy beach, the ship slides over round wooden logs, sea on the left, land rising to the right"}
+  colina: {fondo: rojo, tipo: escena, ref: [a149, a188], p: "Ottoman soldiers with white turbans and dozens of brown oxen pull a big wooden medieval sailing galley with ropes over the top of a green hill on round wooden logs, the ship is on dry land, the long line of oxen walks in front of the ship and goes down the hill to the right, soldiers push the ship from behind on the left, side view"}
+  barco: {fondo: azul, p: "Side view of one medieval Ottoman wooden war galley with one white sail, a red flag and a row of oars, no water, no people"}
+  sorpresa: {fondo: azul, tipo: escena, ref: [a149, h213], p: "Four Byzantine soldiers with steel helmets on top of a stone city wall seen from the front, terrified faces with open mouths and hands on their heads, behind them a blue harbor full of enemy wooden galleys with white sails and red flags"}
+  asalto: {fondo: noche, tipo: escena, ref: [h213, a188], p: "Night assault on a colossal medieval stone city wall, hundreds of Ottoman soldiers with white turbans climb many wooden ladders, burning torches, flaming arrows in the air, defenders with helmets on top of the wall"}
+  puerta: {fondo: noche, tipo: escena, ref: [h213], p: "A huge dark stone city wall at night with one very small wooden door left half open, warm yellow light comes out through the gap, no people"}
+  bloque_muro: {fondo: rojo, ref: [h213], p: "A short thick piece of a medieval stone city wall with three battlements and one small tower, front view, no people"}
+  # --- nuevos ---
+  murallas: {fondo: beige, tipo: escena, ref: [h213], p: "Architecture drawing of a colossal medieval triple defense seen from the side: on the left a wide ditch full of blue water, in the middle a lower stone wall with battlements, on the right a much taller stone wall with big square towers, empty scene without people, without faces, without arms, without legs"}
+  defensor: {fondo: azul, p: "One single Byzantine soldier standing full body, steel helmet, blue tunic, round golden shield and a long spear, looking right, calm face"}
+  cruzados: {fondo: mostaza, tipo: escena, ref: [h213, a188], p: "Medieval knights with white tunics with red crosses climb from tall wooden sailing ships onto a stone sea wall of a harbor city, wooden bridges from the ships to the top of the wall, blue water fills the bottom of the image"}
+  cadena_sola: {fondo: azul, tipo: escena, ref: [h213], p: "Architecture drawing of a huge iron chain floating on wooden barrels across a blue harbor between two round stone towers, empty scene without people, without faces, without arms, without legs, blue water fills the bottom of the image"}
+  mehmed_mapa: {fondo: noche, tipo: escena, ref: [a149, a188], p: "{mehmed} sits alone at a wooden table at night by candlelight staring at a big paper with a drawing of a walled city with domes, obsessed determined eyes"}
+  castillo: {fondo: oliva, tipo: escena, ref: [h213], p: "Architecture drawing of a big medieval stone fortress with three round towers on a green hillside right next to a narrow blue sea strait, black cannons on the walls, empty scene without people, without faces, without arms, without legs"}
+  hundido: {fondo: azul, tipo: escena, ref: [a188, h213], p: "A big stone cannonball smashes into a medieval wooden merchant ship, the ship breaks in two and sinks in blue water, big splashes, sailors jump into the sea, a stone fortress on the green shore on the left"}
+  orban: {fondo: mostaza, ref: [a149, a188], p: "Portrait from the waist up of {orban}, a big hammer resting on his shoulder, proud smile, cut off at the waist by the bottom edge"}
+  orban_emperador: {fondo: beige, tipo: escena, ref: [a149, a188], p: "{orban} proudly holds up a big paper with a drawing of a cannon in front of {constantino}, who sadly shows his empty open purse turned upside down, inside a stone palace hall"}
+  bola: {fondo: terra, p: "One single huge round gray stone ball lying still on the ground, it is a plain object with no legs, no arms, no face, no eyes, no people"}
+  campamento: {fondo: mostaza, tipo: escena, ref: [a188, h213], p: "A gigantic Ottoman army camp with hundreds of colorful tents and red flags in front of a long stone city wall with towers, many soldiers with white turbans"}
+  pocos: {fondo: beige, tipo: escena, ref: [h213], p: "A very long stone city wall with battlements stretching across the whole width of the image, only three tiny Byzantine soldiers with helmets standing very far apart from each other on top of it, lots of empty wall between them"}
+  disparo: {fondo: azul, tipo: escena, ref: [a188, h213], p: "A gigantic medieval bronze bombard cannon on a wooden frame on the left fires a huge stone ball toward a stone city wall on the right, a big orange flame and a cloud of gray smoke come out of its mouth, Ottoman gunners with white turbans cover their ears"}
+  agujero: {fondo: rojo, tipo: escena, ref: [h213], p: "Architecture drawing of a medieval stone city wall with a huge broken hole in the middle, falling stones and a cloud of dust, empty scene without people, without faces, without arms, without legs"}
+  reparan: {fondo: noche, tipo: escena, ref: [h213, a188], p: "At night, Byzantine soldiers with steel helmets fill a big hole in a stone wall with wooden barrels of earth, wooden planks and stones, burning torches"}
+  mehmed_furioso: {fondo: rojo, ref: [a149, a188], p: "Portrait from the waist up of {mehmed}, furious face, shouting with open mouth, both fists raised, cut off at the waist by the bottom edge"}
+  cuatro_barcos: {fondo: azul, tipo: escena, ref: [a188], p: "Four tall medieval sailing ships with big white sails with red crosses sail together on the blue sea, high wooden castles at the front and back of each ship, blue water fills the bottom of the image"}
+  barco_cristiano: {fondo: beige, p: "Side view of one tall medieval sailing ship with big white sails with a red cross and high wooden castles at the front and back, no water, no people"}
+  ganan: {fondo: azul, tipo: escena, ref: [a188, h213], p: "Four tall medieval sailing ships with white sails with red crosses sail through many small low Ottoman galleys, sailors on the tall ships throw stones and shoot arrows down at the small galleys, some small galleys burn, blue sea"}
+  caballo_mar: {fondo: beige, tipo: escena, ref: [a149, a188], p: "{mehmed} rides a brown horse into the sea, the waves reach the chest of the horse, he shouts angrily and shakes his fist at sailing ships far away"}
+  entran: {fondo: azul, tipo: escena, ref: [a188, h213], p: "Four tall sailing ships with white sails with red crosses enter a harbor between two stone towers, Byzantine soldiers with steel helmets on the city walls cheer with raised arms and spears"}
+  colina_vacia: {fondo: oliva, tipo: escena, ref: [h213], p: "Architecture drawing of a big green hill between two blue seas, on one side of the hill a small medieval town with red roofs and one tall round stone tower with a pointed roof, empty scene without people, without faces, without arms, without legs"}
+  camino: {fondo: mostaza, tipo: escena, ref: [a149, a188], p: "Ottoman workers with white turbans lay a long path of round wooden logs up a green hill and spread grease on the logs from wooden buckets"}
+  remando_aire: {fondo: noche, tipo: escena, ref: [a149, a188], p: "A medieval wooden galley with its white sails up rolls on wooden logs over a green hill at night, sailors with white turbans sit inside the ship moving their long oars in the air, a man beats a big drum, brown oxen pull the ship with ropes"}
+  bajada: {fondo: terra, tipo: escena, ref: [a149, a188], p: "A big wooden medieval galley slides down a green hill on round wooden logs toward the blue water of a harbor, a line of brown oxen with ropes walks down in front of it, soldiers with white turbans hold the ropes, side view"}
+  quitan: {fondo: beige, tipo: escena, ref: [a149, h213], p: "Byzantine soldiers with steel helmets and spears walk away from a stone city wall on the left toward a harbor with ships on the right, the top of the wall behind them is left empty"}
+  tuneles: {fondo: terra, tipo: escena, ref: [a188], p: "Cross section of the ground under a stone city wall showing two underground tunnels, in one tunnel Ottoman miners with white turbans dig with pickaxes, in the other tunnel Byzantine soldiers with steel helmets and torches dig toward them, brown earth all around"}
+  hambre: {fondo: noche, tipo: escena, ref: [a149, h213], p: "Three tired thin Byzantine soldiers with steel helmets sit on the ground with their backs against a stone wall, each one looks sadly into one small empty wooden bowl, exhausted faces, no food anywhere, no baskets"}
+  eclipse: {fondo: noche, tipo: escena, ref: [h213, a188], p: "A medieval walled city with domes at night under a big dark red moon that is half covered by a black shadow, frightened people in long robes on the walls point up at the moon"}
+  rezan: {fondo: beige, tipo: escena, ref: [a149, a188], p: "Frightened Byzantine men and women in long robes kneel and pray with their hands together in a street of a medieval city, some of them cry"}
+  mensajero: {fondo: rojo, tipo: escena, ref: [a149, a188], p: "An Ottoman messenger with a white turban hands a rolled letter to {constantino} in a stone palace hall, two Byzantine guards with steel helmets watch"}
+  constantino: {fondo: azul, ref: [a149, a188], p: "Portrait from the waist up of {constantino}, serious brave face, one hand on the hilt of his sword, cut off at the waist by the bottom edge"}
+  oleada: {fondo: mostaza, tipo: escena, ref: [a188, h213], p: "A big crowd of poorly armed Ottoman soldiers in simple clothes and small turbans with wooden clubs, axes and short swords runs screaming from left to right toward a stone city wall, ladders"}
+  jenizaro: {fondo: rojo, ref: [a149, a188], p: "Portrait from the waist up of an Ottoman janissary soldier with a tall white felt hat with a long flap falling down his back, a blue kaftan with golden buttons, a big black mustache, holding a curved saber, fierce face, cut off at the waist by the bottom edge"}
+  giustiniani: {fondo: oliva, ref: [a149, a188], p: "Portrait from the waist up of {giustiniani}, a white bandage on his wounded shoulder, pain on his face, holding his shoulder with one hand, cut off at the waist by the bottom edge"}
+  huyen: {fondo: noche, tipo: escena, ref: [a149, h213], p: "Two soldiers in steel armor carry their wounded commander in steel armor and a red cape through a small gate in a stone wall at night, the other soldiers look scared"}
+  entran_puerta: {fondo: noche, tipo: escena, ref: [h213, a149], p: "A few Ottoman soldiers with white turbans sneak through one very small open wooden door at the bottom of a huge dark stone city wall at night, warm yellow light comes out of the door"}
+  bandera: {fondo: rojo, tipo: escena, ref: [h213, a188], p: "Ottoman soldiers with white turbans plant a big plain red flag on top of a stone tower of a city wall, Byzantine soldiers with steel helmets below look up terrified"}
+  ultimo: {fondo: rojo, tipo: escena, ref: [a149, a188], p: "A Byzantine emperor around fifty with short gray hair, a short gray beard, a bare head without any crown and a long dark red robe with golden trim runs into the battle raising his sword among soldiers fighting with swords and spears, his golden crown lies on the ground behind him"}
+  corona: {fondo: noche, p: "A golden crown with red jewels lying alone on a few gray stones, a little gray smoke, no people"}
+  santa_sofia: {fondo: mostaza, tipo: escena, ref: [a149, h213], p: "{mehmed} walks into a gigantic stone church with a huge round dome and tall arches, rays of light come from the windows of the dome, soldiers with white turbans and red flags walk behind him"}
+  constantino_grande: {fondo: oliva, ref: [a149, a188], p: "Portrait from the waist up of an ancient Roman emperor with short brown hair, a golden laurel wreath and a purple toga, proud face, cut off at the waist by the bottom edge"}
+  # --- short de Cortés ---
+  naves_fuego: {fondo: terra, tipo: escena, ref: [a188, h213], p: "Old Spanish wooden sailing galleons of the 1500s burning in big orange flames next to a sandy tropical beach, black smoke, Spanish soldiers with steel helmets watch from the sand"}
+  cortes_secreto: {fondo: oliva, tipo: escena, ref: [a149, a188], p: "{cortes} whispers a secret into the ear of an old ship captain with a white beard and a blue coat, both look around suspiciously, on a beach with sailing ships behind them"}
+  quieren_volver: {fondo: beige, tipo: escena, ref: [a149, a188], p: "Angry Spanish soldiers of the 1500s with steel helmets argue and point at old wooden sailing ships anchored near a tropical beach, they want to leave"}
+  tabla: {fondo: mostaza, p: "One single old wooden plank full of round holes eaten by small white sea worms, no people"}
+  desarman: {fondo: azul, tipo: escena, ref: [a149, a188], p: "Spanish sailors of the 1500s carry big white sails, heavy iron anchors and coils of rope from wooden sailing ships onto a sandy tropical beach"}
+  hunden: {fondo: terra, tipo: escena, ref: [a188], p: "Architecture drawing of old Spanish wooden sailing ships without sails tilted and half sunk in the shallow blue water next to a sandy tropical beach, empty scene without people, without faces, without arms, without legs"}
+  cargadores: {fondo: mostaza, tipo: escena, ref: [a149, a188], p: "A very long line of indigenous Mesoamerican men in white cotton clothes carry wooden pieces of a boat, planks and masts on their backs along a path through green mountains"}
+largo:
+  # La mañana imposible (apertura en frío)
+  - {t: "Al amanecer del veintidós de abril de mil cuatrocientos cincuenta y tres,", plano: escena, im: cadena_sola, titulo: "22 DE ABRIL DE *1453* @cincuenta", cap: "La mañana imposible", mover: acercar}
+  - {t: "los defensores de Constantinopla miran su puerto, y no entienden lo que ven.", plano: escena, im: sorpresa, titulo: "NO ENTIENDEN *LO QUE VEN* @entienden", sonido: "multitud @miran"}
+  - {t: "Dentro, donde ningún barco enemigo podía entrar, flotan setenta barcos turcos.", plano: cuenta, im: barco, repite: 70, a: 70, en: setenta, texto: "BARCOS DENTRO DEL PUERTO"}
+  - {t: "Y la entrada sigue cerrada con una cadena de hierro que nadie ha roto.", plano: escena, im: cadena, titulo: ["LA *CADENA* @cadena", "SIGUE INTACTA @nadie"], sonido: "hierro @cadena"}
+  - {t: "Esos barcos no entraron por el mar. Cruzaron una montaña.", plano: idea, im: barco_monte, pregunta: cruzaron, titulo: "*CRUZARON* UNA MONTAÑA @cruzaron"}
+  - {t: "Y treinta y siete días después, la ciudad mejor defendida del mundo iba a caer.", plano: cuenta, a: 37, en: treinta y siete, texto: "DÍAS PARA CAER", im: murallas, fondo: rojo}
+  - {t: "Hoy te cuento cómo siete mil hombres aguantaron contra ochenta mil,", plano: versus, izq: {im: defensores, cifra: "7.000", en: siete mil, peso: 1}, der: {im: ejercito, cifra: "80.000", en: contra ochenta, peso: 2}, nota: "Entre 50.000 y 80.000 otomanos, según los estudios recientes"}
+  - {t: "quién era el sultán de veintiún años que lo planeó,", plano: retrato, im: mehmed, nombre: "EL SULTÁN @sultán", dato: "21 AÑOS @veintiún"}
+  - {t: "y por qué, al final, todo se decidió en una puerta pequeña que alguien dejó abierta.", plano: escena, im: puerta, titulo: ["UNA PUERTA *ABIERTA* @abierta"], sonido: "crujido @puerta"}
+  # La ciudad que nadie tomaba
+  - {t: "Esto es Constantinopla, la actual Estambul.", plano: mapa, centro: [29, 39.5], ancho: 34, hacia: [29, 41], zoom: 1.5, puntos: [{en: [28.97, 41.01], nombre: "CONSTANTINOPLA @constantinopla", grande: true}], titulo: "HOY: *ESTAMBUL* @estambul", cap: "La ciudad que nadie tomaba"}
+  - {t: "Durante más de mil años fue la capital del Imperio romano de Oriente.", plano: linea, desde: 300, hasta: 1500, quien: true, eventos: [{v: 330, texto: "330 @durante"}, {v: 1453, texto: "1453", fin: true}], tramo: {de: 330, a: 1453, texto: "1.123 AÑOS", en: mil años}, titulo: "CAPITAL DEL *IMPERIO ROMANO* @capital", fondo: beige}
+  - {t: "Pero en mil cuatrocientos cincuenta y tres,", plano: cuenta, de: 330, a: 1453, sin_puntos: true, en: cincuenta y tres, texto: "", fondo: azul}
+  - {t: "de aquel imperio solo quedan la ciudad y poco más.", plano: mapa, centro: [24, 39.5], ancho: 26, hacia: [26, 39.5], zoom: 1.15, zonas: [{poligono: [[27.8, 41.0], [28.9, 41.35], [29.1, 41.1], [28.6, 40.95]], color: oro, en: la ciudad}, {poligono: [[21.2, 37.0], [22.2, 38.1], [23.3, 37.9], [23.5, 36.6], [22.2, 36.3]], color: oro, en: poco más}], puntos: [{en: [28.97, 41.01], nombre: "", grande: true}], titulo: "LO QUE *QUEDA* @quedan"}
+  - {t: "Eso sí: tiene la mejor defensa del mundo.", plano: escena, im: murallas, titulo: "LA MEJOR *DEFENSA* @defensa", mover: izq}
+  - {t: "Dos de sus lados dan al mar, y el tercero lo cierra una muralla triple:", plano: fichas, fichas: ["MAR @dos", "MAR @lados", "MURALLA @tercero"], titulo: "TRES *LADOS*", fondo: oliva}
+  - {t: "primero un foso, después un muro, y detrás otro todavía más alto,", plano: lista, puntos: ["FOSO @foso", "MURO @un muro", "MURO MÁS ALTO @más alto"], quien: true, fondo: azul}
+  - {t: "de doce metros de alto y casi cinco de grueso.", plano: medida, im: bloque_muro, metros: 12, eje: alto, cifra: "12 METROS @doce", comparar: {im: defensor, metros: 1.7, rotulo: "1,70 m"}}
+  - {t: "Esa muralla de tierra había frenado a ávaros, persas, árabes y búlgaros.", plano: fichas, im: asalto_fallido, fichas: ["ÁVAROS @ávaros", "PERSAS @persas", "ÁRABES @árabes", "BÚLGAROS @búlgaros"], titulo: "NADIE LA *CRUZÓ* @frenado"}
+  - {t: "Y a los propios turcos, que ya lo habían intentado dos veces.", plano: fichas, fichas: ["1394 @turcos", "1422 @intentado"], tachar: dos veces, titulo: "LOS TURCOS *FRACASARON*", fondo: mostaza}
+  - {t: "La única vez que alguien entró, en mil doscientos cuatro, lo hizo por el puerto.", plano: escena, im: cruzados, titulo: ["*1204* @doscientos", "ENTRARON *POR EL PUERTO* @puerto"], sonido: "golpe @entró"}
+  - {t: "Por eso ahora el puerto, el Cuerno de Oro, se cierra con una cadena gigante.", plano: escena, im: cadena_sola, titulo: ["EL *CUERNO DE ORO* @cuerno", "CERRADO CON UNA CADENA @cadena"], sonido: "hierro @cadena", mover: der}
+  # El sultán de 21 años
+  - {t: "Del otro lado está Mehmed Segundo, el sultán de los otomanos.", plano: archivo, archivo: "File:Bellini, Gentile - Sultan Mehmet II.jpg", recorte: [0.12, 0.12, 0.92, 0.6], pie: "RETRATO DE GENTILE BELLINI, 1480", titulo: "*MEHMED II* @mehmed", cap: "El sultán de 21 años"}
+  - {t: "Tiene veintiún años, y desde niño tiene una obsesión: esta ciudad.", plano: escena, im: mehmed_mapa, titulo: ["21 AÑOS @veintiún", "UNA *OBSESIÓN* @obsesión"]}
+  - {t: "Su propio padre ya se había estrellado contra esos muros.", plano: escena, im: asalto_fallido, titulo: "SU PADRE *FRACASÓ* @padre", sello: {texto: "1422 @estrellado", x: 0.8, y: 0.3, tam: 70}, mover: acercar}
+  - {t: "Así que Mehmed se prepara como nadie.", plano: escena, im: mehmed, titulo: "SE *PREPARA* @prepara"}
+  - {t: "Primero construye un castillo junto al Bósforo, en solo cuatro meses.", plano: escena, im: castillo, titulo: ["UN CASTILLO @castillo", "EN *4 MESES* @cuatro meses"], sonido: "golpe @construye"}
+  - {t: "Le pone un nombre que lo dice todo: el que corta la garganta.", plano: escena, im: castillo, titulo: "«EL QUE CORTA *LA GARGANTA*» @corta", mover: acercar, foco: [0.5, 0.45]}
+  - {t: "Desde ahí hunde a cualquier barco que intente pasar sin detenerse.", plano: escena, im: hundido, titulo: "*HUNDIDO* @hunde", temblor: hunde, sonido: "agua @barco"}
+  - {t: "Después aparece un ingeniero húngaro llamado Orbán.", plano: retrato, im: orban, nombre: "ORBÁN @orbán", dato: "INGENIERO @ingeniero"}
+  - {t: "Antes le había ofrecido su cañón al emperador de Constantinopla.", plano: escena, im: orban_emperador, titulo: "PRIMERO, *AL EMPERADOR* @emperador"}
+  - {t: "Pero el emperador no podía pagarle. Mehmed sí.", plano: escena, im: orban_emperador, titulo: "NO PODÍA *PAGARLE* @pagarle", sonido: "monedas @pagarle", mover: acercar, foco: [0.65, 0.55]}
+  - {t: "Y Orbán le fabrica un monstruo: un cañón de ocho metros.", plano: medida, im: canon, metros: 8.2, cifra: "8 METROS @ocho metros", comparar: {im: artillero, metros: 1.7, rotulo: "1,70 m"}, titulo: "UN *MONSTRUO* @monstruo"}
+  - {t: "Dispara bolas de piedra de más de quinientos kilos.", plano: cuenta, im: bola, a: 500, en: quinientos, prefijo: "+", sufijo: " KG", texto: "CADA BOLA DE PIEDRA"}
+  - {t: "Para moverlo hacen falta sesenta bueyes y cientos de hombres.", plano: cuenta, im: buey, repite: 60, a: 60, en: sesenta, texto: "BUEYES PARA MOVERLO"}
+  - {t: "Y lo arrastran desde Edirne hasta las murallas durante más de un mes.", plano: mapa, centro: [27.8, 41.3], ancho: 6, puntos: [{en: [26.56, 41.68], nombre: "EDIRNE @edirne"}, {en: [28.97, 41.01], nombre: "CONSTANTINOPLA", grande: true}], flechas: [{de: [26.56, 41.68], a: [28.97, 41.01], en: arrastran}], titulo: "MÁS DE *UN MES* @mes"}
+  # El asedio
+  - {t: "El seis de abril empieza el asedio.", plano: escena, im: campamento, titulo: "6 DE ABRIL: *EL ASEDIO* @asedio", cap: "Empieza el asedio", sonido: "multitud @asedio"}
+  - {t: "Siete mil defensores para cuidar casi veinte kilómetros de murallas.", plano: escena, im: pocos, titulo: ["7.000 HOMBRES @siete", "*20 KM* DE MURALLA @veinte"]}
+  - {t: "Y enfrente, según los cálculos de hoy, unos ochenta mil soldados.", plano: barras, barras: [{valor: 7000, rotulo: "DEFENSORES", texto: "7.000"}, {valor: 80000, rotulo: "OTOMANOS", texto: "80.000", en: ochenta mil}], nota: "Las crónicas de la época dan cifras todavía mayores"}
+  - {t: "Entonces, el cañón gigante empieza a disparar.", plano: escena, im: disparo, titulo: "*¡FUEGO!* @disparar", temblor: disparar, sonido: "trueno @disparar"}
+  - {t: "Cada piedra que llega abre un agujero enorme en la muralla.", plano: escena, im: agujero, titulo: "UN *AGUJERO* ENORME @agujero", sonido: "golpe @agujero"}
+  - {t: "Pero es tan grande que solo puede disparar unas siete veces al día.", plano: cuenta, im: bola, repite: 7, a: 7, en: siete veces, texto: "DISPAROS AL DÍA"}
+  - {t: "Y cada noche, los defensores tapan los agujeros con tierra, madera y piedras.", plano: escena, im: reparan, titulo: "CADA NOCHE, *LO TAPAN* @tapan"}
+  - {t: "El asedio se atasca. Y entonces llega el golpe que más le duele a Mehmed.", plano: idea, im: mehmed_furioso, pregunta: golpe, titulo: "EL GOLPE QUE *MÁS LE DUELE* @duele"}
+  # La humillación
+  - {t: "El veinte de abril, cuatro barcos cristianos llegan con comida y armas.", plano: escena, im: cuatro_barcos, titulo: "20 DE ABRIL: *4 BARCOS* @cuatro", cap: "La humillación", sonido: "viento @llegan"}
+  - {t: "Mehmed manda contra ellos a toda su flota: más de cien barcos.", plano: versus, izq: {im: barco_cristiano, cifra: "4", peso: 1}, der: {im: barco, cifra: "+100", en: cien, peso: 2}}
+  - {t: "Y, contra todo pronóstico, ganan los cuatro.", plano: escena, im: ganan, titulo: "GANAN *LOS CUATRO* @ganan"}
+  - {t: "Son más altos, y desde arriba les tiran piedras y flechas.", plano: escena, im: ganan, titulo: "*DESDE ARRIBA* @arriba", sonido: "fuego @piedras", mover: acercar, foco: [0.4, 0.4]}
+  - {t: "Mehmed lo ve todo desde la orilla.", plano: escena, im: mehmed_furioso, titulo: "LO VE *TODO* @todo"}
+  - {t: "Y de pura rabia, mete su caballo en el mar.", plano: escena, im: caballo_mar, titulo: "*DE PURA RABIA* @rabia", sonido: "agua @mar"}
+  - {t: "Los barcos entran al puerto. Es una humillación delante de todo su ejército.", plano: escena, im: entran, titulo: "UNA *HUMILLACIÓN* @humillación", sonido: "multitud @entran"}
+  - {t: "Y dos días después, Mehmed hace algo que nadie en la ciudad esperaba.", plano: idea, im: barco_monte, pregunta: esperaba, titulo: "ALGO QUE *NADIE ESPERABA* @esperaba"}
+  # Barcos por una montaña
+  - {t: "Si sus barcos no pueden cruzar la cadena, la van a rodear por tierra.", plano: escena, im: cadena, titulo: "LA RODEARÁ *POR TIERRA* @tierra", flecha: {de: [0.15, 0.75], a: [0.85, 0.35], en: rodear}, cap: "Barcos por una montaña"}
+  - {t: "Detrás del barrio de Gálata hay una colina.", plano: escena, im: colina_vacia, titulo: "LA COLINA DE *GÁLATA* @gálata", mover: der}
+  - {t: "Preparan un camino de troncos, y los untan con grasa para que resbalen.", plano: escena, im: camino, titulo: "TRONCOS *CON GRASA* @grasa"}
+  - {t: "En la noche del veintiuno de abril, sacan los barcos del agua.", plano: escena, im: sacar, titulo: "21 DE ABRIL: *FUERA DEL AGUA* @sacan", sonido: "agua @sacan"}
+  - {t: "Bueyes y hombres los arrastran con cuerdas, colina arriba.", plano: escena, im: colina, titulo: "*COLINA ARRIBA* @arriba", sonido: "crujido @arrastran"}
+  - {t: "Según un cronista, los remeros iban sentados en sus puestos,", plano: escena, im: colina, titulo: "LOS *REMEROS* @remeros", sello: {texto: "SEGÚN CRITÓBULO @cronista", x: 0.82, y: 0.32, tam: 44}, mover: acercar, foco: [0.45, 0.5]}
+  - {t: "remando en el aire, con las velas desplegadas.", plano: escena, im: remando_aire, titulo: "REMANDO *EN EL AIRE* @aire"}
+  - {t: "Más de un kilómetro por tierra, y después, colina abajo hasta el puerto.", plano: escena, im: bajada, titulo: "MÁS DE *1 KM* POR TIERRA @kilómetro", sonido: "rodar @abajo"}
+  - {t: "Al amanecer, setenta barcos turcos flotan dentro del Cuerno de Oro.", plano: escena, im: sorpresa, titulo: ["¡DENTRO DEL *PUERTO*! @dentro"], sonido: "multitud @flotan"}
+  - {t: "Ahora los defensores también tienen que vigilar las murallas del puerto.", plano: balanza, izq: {im: defensores, rotulo: "7.000", en: defensores}, der: {im: bloque_muro, rotulo: "+5 KM DE MURALLA", en: murallas del puerto}, gana: der, quien: true, fondo: rojo}
+  - {t: "Y cada soldado que mandan al puerto es un soldado menos en la muralla de tierra.", plano: escena, im: quitan, titulo: "UN SOLDADO *MENOS* @menos"}
+  # Túneles y un eclipse
+  - {t: "Pasan las semanas. Los turcos cavan túneles bajo la muralla.", plano: escena, im: tuneles, titulo: "TÚNELES *BAJO LA MURALLA* @túneles", cap: "Túneles y un eclipse"}
+  - {t: "Y los defensores cavan otros para encontrarlos, y pelean bajo tierra.", plano: escena, im: tuneles, titulo: "PELEAN *BAJO TIERRA* @pelean", mover: acercar, foco: [0.6, 0.6]}
+  - {t: "En la ciudad la comida se acaba, y los hombres ya casi no duermen.", plano: escena, im: hambre, titulo: "SIN COMIDA, *SIN DORMIR* @duermen"}
+  - {t: "Y entonces, el veintidós de mayo, la luna se oscurece.", plano: escena, im: eclipse, titulo: "22 DE MAYO: *LA LUNA* @luna", sonido: "viento @oscurece"}
+  - {t: "Había una profecía: la ciudad no caería mientras la luna creciera en el cielo.", plano: cita, cita: "LA CIUDAD NO CAERÁ MIENTRAS LA LUNA CREZCA", autor: "PROFECÍA, SEGÚN LAS CRÓNICAS", im: eclipse}
+  - {t: "Para muchos, ese eclipse fue la señal de que el final estaba cerca.", plano: escena, im: rezan, titulo: "UNA *SEÑAL* @señal"}
+  # La última noche
+  - {t: "Mehmed le ofrece al emperador una salida:", plano: escena, im: mensajero, titulo: "UNA *SALIDA* @salida", cap: "La última noche"}
+  - {t: "si entrega la ciudad, podrá irse con vida.", plano: escena, im: mensajero, titulo: "*RÍNDETE* Y VIVIRÁS @vida", mover: acercar, foco: [0.55, 0.5]}
+  - {t: "El emperador se llama Constantino Once, y responde que no.", plano: retrato, im: constantino, nombre: "CONSTANTINO XI @constantino", dato: "EMPERADOR @emperador", sello: {texto: "NO @no", x: 0.58, y: 0.2, tam: 90}}
+  - {t: "Dice que entregar la ciudad no depende de él, ni de nadie que viva en ella.", plano: cita, cita: "ENTREGAR LA CIUDAD NO ME CORRESPONDE NI A MÍ NI A NADIE", autor: "CONSTANTINO XI, SEGÚN LAS CRÓNICAS", im: constantino}
+  - {t: "En la madrugada del veintinueve de mayo empieza el asalto final.", plano: escena, im: asalto, titulo: ["29 DE MAYO @veintinueve", "EL *ASALTO FINAL* @asalto"], sonido: "fuego @asalto"}
+  - {t: "Mehmed ataca en tres oleadas.", plano: lista, puntos: ["VOLUNTARIOS @tres", "TROPAS DE ANATOLIA @oleadas", "JENÍZAROS @oleadas"], quien: true, fondo: oliva}
+  - {t: "Primero, miles de voluntarios mal armados, solo para cansar a los defensores.", plano: escena, im: oleada, titulo: "PARA *CANSARLOS* @cansar", sonido: "multitud @voluntarios"}
+  - {t: "Después, las tropas de Anatolia, que abren una brecha, pero son rechazadas.", plano: escena, im: asalto_fallido, titulo: "*RECHAZADOS* @rechazadas", sonido: "golpe @brecha"}
+  - {t: "Y al final, su tropa de élite: los jenízaros.", plano: retrato, im: jenizaro, nombre: "JENÍZAROS @jenízaros", dato: "LA ÉLITE @élite"}
+  - {t: "Justo entonces, una flecha o una bala hiere a Giustiniani, el jefe genovés de la defensa.", plano: retrato, im: giustiniani, nombre: "GIUSTINIANI @giustiniani", dato: "JEFE DE LA DEFENSA @jefe", lado: izq}
+  - {t: "Sus hombres lo ven salir herido, y creen que todo está perdido.", plano: escena, im: huyen, titulo: "*TODO ESTÁ PERDIDO* @perdido"}
+  - {t: "Y en ese momento, según el cronista Ducas, pasa lo de la puerta.", plano: escena, im: puerta, titulo: "LA *PUERTA* @puerta", sello: {texto: "SEGÚN DUCAS @cronista", x: 0.8, y: 0.42, tam: 46}, mover: acercar, foco: [0.5, 0.7]}
+  - {t: "Una puerta pequeña de la muralla, la Kerkoporta, se había quedado abierta.", plano: escena, im: entran_puerta, titulo: "LA *KERKOPORTA* @kerkoporta", sonido: "crujido @abierta"}
+  - {t: "Unos cincuenta soldados turcos entran por ahí y suben a una torre.", plano: cuenta, im: artillero, repite: 50, a: 50, en: cincuenta, texto: "SOLDADOS POR LA PUERTA"}
+  - {t: "Allí clavan su bandera. Los defensores la ven, y empieza el pánico.", plano: escena, im: bandera, titulo: "*PÁNICO* @pánico", sonido: "multitud @pánico"}
+  - {t: "Según se cuenta, el emperador se quitó sus insignias y se lanzó a la pelea.", plano: escena, im: ultimo, titulo: "SE LANZÓ *A LA PELEA* @pelea", sonido: "hierro @lanzó"}
+  - {t: "Su cuerpo nunca se pudo identificar con certeza.", plano: escena, im: corona, titulo: "NUNCA LO *IDENTIFICARON* @identificar"}
+  - {t: "Esa tarde, Mehmed entra en la ciudad,", plano: escena, im: ejercito, titulo: "ESA TARDE, *ENTRA* @entra", sonido: "multitud @entra"}
+  - {t: "y va directo a la gran iglesia de Santa Sofía.", plano: escena, im: santa_sofia, titulo: "*SANTA SOFÍA* @santa", sonido: "campana @iglesia"}
+  - {t: "Después de mil ciento veintitrés años, la capital del Imperio romano de Oriente es otomana.", plano: cuenta, a: 1123, en: veintitrés, texto: "AÑOS DE IMPERIO", im: bandera, fondo: noche}
+  - {t: "Y el último emperador romano se llamaba igual que el fundador de la ciudad: Constantino.", plano: versus, izq: {im: constantino_grande, cifra: "330", rotulo: "CONSTANTINO I", en: fundador}, der: {im: constantino, cifra: "1453", rotulo: "CONSTANTINO XI", en: último}}
+  # ¿Cómo cayó?
+  - {t: "¿Cómo cae, en cincuenta y tres días, una muralla que había aguantado mil años?", plano: balanza, quien: true, izq: {im: canon, rotulo: "53 DÍAS", en: cincuenta}, der: {im: bloque_muro, rotulo: "1.000 AÑOS", en: una muralla}, gana: izq, titulo: "¿CÓMO CAE EN *53 DÍAS*? @cómo", fondo: rojo, cap: "¿Cómo cayó?"}
+  - {t: "Por un cañón que el emperador no pudo pagar, y setenta barcos que cruzaron una colina.", plano: suma, piezas: [{im: canon, rotulo: "EL CAÑÓN", en: cañón}, "+", {im: barco, rotulo: "70 BARCOS", en: setenta}, "=", {im: agujero, rotulo: "MURALLA ROTA", en: colina}]}
+  - {t: "Por un sultán de veintiún años que no aceptó que algo fuera imposible.", plano: retrato, im: mehmed, nombre: "MEHMED II", dato: "«EL CONQUISTADOR» @imposible"}
+  - {t: "Y quizá, por una puerta pequeña que alguien olvidó cerrar.", plano: escena, im: puerta, titulo: ["ALGUIEN OLVIDÓ", "CERRAR *UNA PUERTA* @cerrar"], capas: [{im: artillero, x: 0.68, y: 0.93, alto: 0.3, en: cerrar}]}
+  - {t: "¿Tú crees que la ciudad habría resistido con esa puerta cerrada? Te leo en los comentarios.", plano: idea, im: puerta, pregunta: resistido, titulo: "¿HABRÍA *RESISTIDO*? @resistido"}
+shorts:
+  - titulo: "Un sultán de 21 AÑOS pasó 70 barcos por una montaña #historia"
+    descripcion: |-
+      En abril de 1453, Mehmed II tenía 21 años y quería Constantinopla, la ciudad mejor defendida del mundo. El puerto lo cerraba una cadena de hierro, así que una noche sacó unos setenta barcos del agua y los hizo cruzar una colina detrás de Gálata, sobre troncos untados con grasa y arrastrados por bueyes. Al amanecer estaban dentro del puerto. Pero no fue eso lo que hizo caer la ciudad.
+
+      ▶ La historia completa, con el cañón de ocho metros y la puerta que alguien dejó abierta: {LARGO}
+
+      ¿Tú habrías defendido esa muralla? Te leo.
+
+      #historiaexplicada #constantinopla #1453 #shorts
+    etiquetas: [constantinopla, mehmed ii, caida de constantinopla, barcos por tierra, imperio otomano, historia, shorts]
+    gancho: "BARCOS POR UNA MONTAÑA"
+    refiere_largo: true
+    publicar_en: "2026-12-16T12:00:00-05:00"
+    planos:
+      - {t: "Este sultán de veintiún años", plano: escena, im: colina, titulo: "21 AÑOS @veintiún"}
+      - {t: "pasó setenta barcos por encima de una montaña.", plano: idea, im: barco_monte, pregunta: montaña, titulo: "*70 BARCOS* @setenta"}
+      - {t: "Lo hizo en una sola noche, y nadie en la ciudad lo vio venir.", plano: escena, im: sorpresa, titulo: "*EN UNA NOCHE* @noche", sonido: "multitud @nadie"}
+      - {t: "Quería Constantinopla, la ciudad mejor defendida del mundo.", plano: mapa, centro: [29, 39.5], ancho: 14, hacia: [29, 41], zoom: 1.5, puntos: [{en: [28.97, 41.01], nombre: "CONSTANTINOPLA @constantinopla", grande: true}]}
+      - {t: "Siete mil defensores contra ochenta mil.", plano: versus, izq: {im: defensores, cifra: "7.000"}, der: {im: ejercito, cifra: "80.000", en: contra ochenta}}
+      - {t: "Su muralla no había caído en mil años.", plano: fichas, im: asalto_fallido, fichas: ["626", "717", "1422"], tachar: caído}
+      - {t: "Y el puerto lo cerraba una cadena de hierro.", plano: escena, im: cadena, titulo: "UNA *CADENA* @cadena", sonido: "hierro @cadena"}
+      - {t: "Así que sacó los barcos del agua,", plano: escena, im: sacar, titulo: "FUERA *DEL AGUA* @sacó"}
+      - {t: "con troncos, grasa, cuerdas y bueyes.", plano: lista, puntos: ["TRONCOS @troncos", "GRASA @grasa", "BUEYES @bueyes"], quien: true, fondo: oliva}
+      - {t: "Según un cronista, los remeros remaban en el aire.", plano: escena, im: remando_aire, titulo: "REMANDO *EN EL AIRE* @aire"}
+      - {t: "Al amanecer, estaban al otro lado de la cadena.", plano: cuenta, im: barco, repite: 12, a: 70, en: otro lado, texto: "BARCOS"}
+      - {t: "La ciudad aguantó treinta y siete días más.", plano: linea, desde: 0, hasta: 53, eventos: [{v: 0, texto: "6 ABR"}, {v: 16, texto: "22 ABR"}, {v: 53, texto: "29 MAY", fin: true}], tramo: {de: 16, a: 53, texto: "37 DÍAS", en: treinta y siete}, fondo: beige}
+      - {t: "Pero lo que la hizo caer al final fue algo mucho más pequeño.", plano: escena, im: puerta, titulo: "*¿QUÉ?* @pequeño"}
+      - {t: "¿Tú habrías defendido esa muralla?", plano: balanza, izq: {im: defensores, rotulo: "7.000"}, der: {im: ejercito, rotulo: "80.000", en: muralla}, gana: der, fondo: rojo}
+      - {t: "Porque del otro lado estaba él:", plano: retrato, im: mehmed, nombre: "MEHMED II", dato: "21 AÑOS"}
+  - titulo: "Cortés NUNCA quemó sus naves: hizo algo más astuto #historia #mexico"
+    descripcion: |-
+      «Quemar las naves» es una de las frases más famosas de la conquista de México, pero Hernán Cortés no quemó sus barcos. En 1519, en la costa de Veracruz, varios de sus hombres querían volver a Cuba. Cortés convenció a los pilotos de decir que los barcos estaban comidos de broma (gusanos de mar), les quitó velas, anclas, clavos y cuerdas, y los hizo encallar y hundirse junto a la playa. Él mismo lo cuenta en sus cartas al rey. Con lo que guardó, Martín López construyó dos años después trece bergantines, que miles de cargadores tlaxcaltecas llevaron por tierra, en piezas, hasta el lago de Tenochtitlan. La versión del fuego apareció después.
+
+      ¿Qué otro mito de la conquista quieres que desmienta? Te leo.
+
+      #historiaexplicada #mexico #hernancortes #mitos #shorts
+    etiquetas: [hernan cortes, quemar las naves, conquista de mexico, mitos de la historia, tenochtitlan, veracruz 1519, historia de mexico, shorts]
+    gancho: "NUNCA LAS QUEMÓ"
+    lista: mitos
+    publicar_en: "2026-12-16T09:00:00-05:00"
+    planos:
+      - {t: "Todos dicen que Cortés quemó sus naves", plano: escena, im: naves_fuego, sonido: "fuego @quemó"}
+      - {t: "para que nadie pudiera volver, pero no quemó ni una.", plano: escena, im: naves_fuego, tachar: {en: ni una, x: 0.5, y: 0.5}, titulo: "*NI UNA* @ni una", mover: acercar}
+      - {t: "Hizo algo más astuto y lo tapó con una mentira.", plano: escena, im: cortes_secreto, titulo: "UNA *MENTIRA* @mentira"}
+      - {t: "En mil quinientos diecinueve, en la costa de México,", plano: mapa, centro: [-92, 21], ancho: 22, hacia: [-96, 19.5], zoom: 1.4, puntos: [{en: [-96.13, 19.19], nombre: "VERACRUZ @costa", grande: true}], titulo: "*1519* @diecinueve"}
+      - {t: "varios de sus hombres querían regresar a Cuba.", plano: escena, im: quieren_volver, titulo: "QUIEREN *VOLVER* @regresar"}
+      - {t: "Convenció a sus pilotos de decir que los barcos estaban podridos,", plano: escena, im: cortes_secreto, titulo: "«ESTÁN *PODRIDOS*» @podridos", mover: acercar}
+      - {t: "comidos por gusanos de mar.", plano: escena, im: tabla, titulo: "*GUSANOS* DE MAR @gusanos"}
+      - {t: "Les quitó velas, anclas, clavos y cuerdas,", plano: escena, im: desarman, titulo: "SE LO QUITÓ *TODO* @cuerdas"}
+      - {t: "y los hizo hundir junto a la playa.", plano: escena, im: hunden, titulo: "*HUNDIDOS*, NO QUEMADOS @hundir", sonido: "agua @hundir"}
+      - {t: "Sin barcos, nadie podía volver.", plano: mapa, centro: [-89, 21], ancho: 22, puntos: [{en: [-96.13, 19.19], nombre: "VERACRUZ"}, {en: [-82.38, 23.13], nombre: "CUBA @volver"}], flechas: [{de: [-96.13, 19.19], a: [-82.38, 23.13], en: volver}], tachar: {en: nadie, x: 0.55, y: 0.45}}
+      - {t: "Con lo que guardó, mandó hacer trece barcos dos años después,", plano: cuenta, im: barco_cristiano, repite: 13, a: 13, en: trece, texto: "BERGANTINES"}
+      - {t: "que llevaron por tierra, en piezas, hasta el lago de Tenochtitlan.", plano: escena, im: cargadores, titulo: "POR TIERRA, *EN PIEZAS* @piezas"}
+      - {t: "Lo del fuego se inventó después.", plano: escena, im: naves_fuego, tachar: {en: inventó, x: 0.5, y: 0.5}, titulo: "EL FUEGO, *UN INVENTO* @inventó", mover: alejar}
+      - {t: "¿Tú habrías seguido a un capitán que te deja sin barcos?", plano: escena, im: quieren_volver, titulo: "*¿LO HABRÍAS SEGUIDO?* @seguido", mover: acercar}
+      - {t: "Y aun así, todos dicen que Cortés quemó sus naves.", plano: escena, im: naves_fuego, titulo: "*¿QUEMÓ* SUS NAVES? @naves"}

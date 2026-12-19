@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.mp4
+*.wav
+!estilos/*/voz/*.wav
+trabajo/
+client_secret*.json
+token*.json
+.env
+*.pem
+.superpowers/
+herramientas/patrones_locales.txt
+.pytest_cache/
+interfaz/node_modules/
+interfaz/dist/
+/dist/

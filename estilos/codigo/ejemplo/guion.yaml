@@ -1,0 +1,307 @@
+# Cicerón. Largo 17:00 + short puente 17:00 + short suelto (Craso y los incendios) 09:00. Motor «explicador».
+# Fuentes:
+#  - Nace en Arpino en 106 a. C., «hombre nuevo»; estudia en Atenas y Rodas (79-77 a. C.); cónsul en 63 a. C. (Plutarco, Cicerón).
+#  - Lex Cincia (204 a. C.): los abogados no podían cobrar. Herencias: «más de veinte millones de sestercios» (Filípica II, 40).
+#  - Sexto Roscio (80 a. C.), acusación movida por Crisógono, protegido de Sila. Verres: Cicerón le reclama 40 millones (Div. in Caec. 19); huye tras la primera vista.
+#  - Catilina, cargado de deudas, promete «tablas nuevas» (borrar deudas: Salustio); «Quo usque tandem…» (8-nov-63); cinco cómplices ejecutados sin juicio (5-dic-63); «padre de la patria».
+#  - Casa de Craso en el Palatino: 3.500.000 HS y la broma de la conspiración (Ad Fam. 5.6, dic. 62). Préstamo secreto de 2 millones de Publio Sila y la frase del «padre de familia» (Aulo Gelio 12.12).
+#  - Paga del legionario antes de César: ~450 HS al año (112,5 denarios; César la duplicó: Suetonio, César 26).
+#  - Villas en Túsculo, Formia, Pompeya, Cumas… Tiendas derrumbadas y «hasta los ratones se mudaron» (Ad Att. 14.9).
+#  - Ley de Clodio (58 a. C.), destierro, casa saqueada y derribada, santuario de la Libertad en el solar (De domo sua). Vuelve en sept. 57 (~18 meses).
+#    Indemnización: 2.000.000 por la casa del Palatino, 500.000 Túsculo, 250.000 Formia; él se queja (Ad Att. 4.2.5).
+#  - «Non intellegunt homines quam magnum vectigal sit parsimonia» (Paradoxa Stoicorum 6.49). De officiis 1.92: el patrimonio se gana sin deshonra, se conserva con cuidado y austeridad y con lo mismo se aumenta.
+#  - Filípicas (14 discursos, 44-43 a. C.); proscripción; muerto el 7-dic-43 cerca de Formia por Popilio, a quien había defendido (Plutarco, Cicerón 48-49); cabeza y manos en los Rostra. 63 años.
+#  - Craso (short suelto): compraba casas en llamas y las vecinas a precio de miedo; más de quinientos esclavos albañiles y constructores; así fue dueño de la mayor parte de Roma (Plutarco, Craso 2).
+titulo: "Salvó a Roma de los endeudados… y se ENDEUDÓ por una mansión"
+descripcion: |-
+  Salvó a Roma de una conspiración de endeudados… y un año después se endeudó hasta el cuello por una mansión. Te cuento la vida de Cicerón, el abogado más famoso de Roma, como una historia: el «hombre nuevo» que llegó a cónsul con su voz, el abogado que tenía prohibido cobrar y vivía de herencias, la casa de Craso comprada con dinero prestado (y negada en público), las tiendas que se derrumbaron con todo y ratones, el día que le tumbaron la casa y la frase que escribió sobre la austeridad. Al final, las 5 reglas de dinero que nos deja su vida.
+
+  ⏱️ En este video:
+  {CAPITULOS}
+
+
+  💬 ¿Qué has comprado alguna vez solo para que te vieran? Comenta.
+
+
+  📚 Referencias: Cicerón, Cartas a los familiares 5.6 y Cartas a Ático 4.2 y 14.9, Filípicas, Paradojas de los estoicos, Sobre los deberes; Plutarco, Vida de Cicerón; Aulo Gelio, Noches áticas 12.12; Salustio, La conjuración de Catilina. Las cifras en sestercios son las que dan esas fuentes; la paga del soldado es aproximada. Las reglas de dinero son lecciones de la historia, no asesoría financiera personal.
+
+  #estoicismo #ciceron #filosofia #dinero
+etiquetas: [cicerón, marco tulio cicerón, cicerón y el dinero, catilina, craso, roma antigua, estoicismo, filosofía estoica, deudas, finanzas personales, austeridad, vivir por debajo de tus posibilidades, disciplina]
+publicar_en: "2026-12-16T17:00:00-05:00"
+miniatura: {etiqueta: "DEBÍA MILLONES", palabra: "CICERÓN", prompt: "a luxurious roman mansion with columns on top of a tall shaky tower of rolled debt scrolls about to collapse, gold line art on pure black"}
+personajes:
+  ciceron: "a middle-aged clean-shaven Roman man with short gray hair and a white toga with one wide purple stripe"
+  ciceron_joven: "a young clean-shaven Roman man with short dark brown hair and a plain white toga"
+  catilina: "a Roman nobleman with messy black hair, a black beard, a bare head and a dark gray toga"
+  craso: "a smiling old bald rich Roman man with a red toga and golden rings"
+  clodio: "a young arrogant Roman man with curly blond hair, a bare head and a bright yellow toga"
+  antonio: "a strong Roman general with curly dark hair, a short dark beard, bronze armor and a red cape"
+  verres: "a fat greedy Roman governor with a bald head and a white toga with a purple border"
+  sila: "a stern old Roman dictator with white hair, a red blotchy face and a purple toga"
+dibujos:
+  # --- de la muestra aprobada (mismo texto = no se vuelven a dibujar) ---
+  ciceron: {fondo: verde, p: "Portrait from the waist up of {ciceron}, one hand raised like a great orator, proud smile, looking at the viewer, cut off at the waist by the bottom edge"}
+  senado: {fondo: crema, tipo: escena, p: "{ciceron} stands on the left and points with his finger at a guilty man with messy black hair, a black beard, a bare head and a dark gray toga who sits alone on a marble bench on the right, behind them shocked old Roman senators with bare heads and white togas sit on marble steps"}
+  aplastado: {fondo: vino, p: "{ciceron} standing full body, bent forward under an enormous heavy mountain of brown money sacks tied with rope that he carries on his back, the mountain of sacks is three times bigger than him, his knees shake, big drops of sweat, desperate face"}
+  casa: {fondo: noche, p: "One luxurious ancient Roman mansion with white marble columns, red tile roof, a golden door and two cypress trees, front view, no people"}
+  palatino: {fondo: arena, tipo: escena, p: "A big green hill covered with luxurious ancient Roman mansions with white columns and red tile roofs, the largest mansion on the very top, small white temples at the foot of the hill, no people"}
+  trato: {fondo: verde, tipo: escena, p: "On the left a smiling old bald rich Roman man with a red toga and golden rings hands over one big golden key to {ciceron} who stands on the right with both hands open and happy eyes, a luxurious Roman mansion with columns behind them"}
+  soldado: {fondo: crema, p: "One single Roman legionary standing full body, steel helmet with a red crest, red tunic, steel armor, he looks with a sad face at three small gold coins on his open palm, no shield, no sword"}
+  soldado_viejo: {fondo: grafito, p: "One single extremely old Roman legionary standing full body, bent over a wooden walking stick, a white beard so long that it reaches the floor, rusty steel helmet with a red crest, spider webs hang from his helmet"}
+  bolsa: {fondo: noche, p: "{ciceron} standing full body shows a big brown leather sack that he holds upside down in front of him with both hands, the sack is totally empty and flat, one moth flies out of it, sad worried face"}
+  saco: {fondo: arena, p: "One big open brown leather sack full of shiny gold coins, some coins on the floor, no people"}
+  escribe: {fondo: pizarra, tipo: escena, p: "{ciceron} sits at a wooden desk and writes on a papyrus scroll with a reed pen, a small oil lamp with a yellow flame on the desk, mischievous smile, side view"}
+  derribo: {fondo: vino, tipo: escena, p: "An angry crowd of Roman men with tunics, hammers, ropes and burning torches tears down a luxurious Roman mansion, white marble columns break and fall, big dust clouds"}
+  mirones: {fondo: crema, tipo: escena, p: "A crowd of small poor Roman citizens in the bottom of the image seen from behind look up amazed at a luxurious Roman mansion with columns on top of a hill, {ciceron} waves from its balcony"}
+  casita: {fondo: noche, p: "Architecture drawing of one small humble mud brick hut with a straw roof, a closed wooden door, one tiny window and one clay pot on the ground beside the wall, front view, empty scene without people, without faces, without arms, without legs"}
+  # --- nuevos ---
+  orador: {fondo: crema, tipo: escena, p: "{ciceron} speaks passionately on a stone platform in the Roman forum with one arm raised, a big crowd of Romans in togas listens amazed"}
+  busto: {fondo: grafito, p: "One single white marble bust of an old bearded Roman ancestor on a small marble column, front view, the bust is only a carved stone head and shoulders, it has no arms, no hands and no stick limbs, no people"}
+  desprecio: {fondo: vino, tipo: escena, p: "Old Roman senators with bare heads and white togas sit high on marble benches and look down with contempt at {ciceron_joven} who stands alone below them"}
+  practica: {fondo: noche, tipo: escena, p: "{ciceron_joven} practices a speech alone at night in a small room with one arm raised, papyrus scrolls all over the floor, a small oil lamp"}
+  abogado: {fondo: arena, tipo: escena, p: "{ciceron} firmly pushes away with his open hand a bag of gold coins that a grateful client in a brown tunic offers him, in a Roman courtyard with columns"}
+  juicio: {fondo: pizarra, tipo: escena, p: "{ciceron_joven} defends a frightened man in front of old Roman judges on marble seats, a rich arrogant man in a golden tunic glares at him from the side"}
+  sila: {fondo: vino, p: "Portrait from the waist up of {sila}, cold cruel eyes, arms crossed, cut off at the waist by the bottom edge"}
+  aclaman: {fondo: crema, tipo: escena, p: "A happy crowd of Romans in togas cheers and throws flowers at {ciceron} who raises both arms in the middle of the crowd"}
+  verres: {fondo: arena, p: "Portrait from the waist up of {verres}, greedy smile, hugging a golden statue and two golden vases, cut off at the waist by the bottom edge"}
+  verres_huye: {fondo: verde, tipo: escena, p: "{verres} runs away scared out of a stone city gate carrying golden statues and golden vases in his arms, some of them fall on the ground"}
+  testamento: {fondo: crema, tipo: escena, p: "A grateful old Roman man with a white beard sitting on a wooden bed hands a sealed papyrus scroll and a bag of gold coins to {ciceron}"}
+  gasta: {fondo: arena, tipo: escena, p: "{ciceron} happily buys white marble Greek statues and fancy furniture at a Roman market, gold coins fly out of his hands, the merchants smile"}
+  sombra: {fondo: pizarra, tipo: escena, p: "{ciceron} walks happily along a Roman street, behind him on the wall his huge black shadow has the shape of a giant money sack"}
+  catilina: {fondo: grafito, p: "Portrait from the waist up of {catilina}, scheming smile, a small dagger half hidden under his toga, cut off at the waist by the bottom edge"}
+  deudores: {fondo: vino, tipo: escena, p: "A group of ruined Roman noblemen in fancy togas show their empty purses turned upside down, a pile of papyrus scrolls on the floor, worried faces"}
+  borrar: {fondo: arena, tipo: escena, p: "{catilina} tears papyrus scrolls in half and throws the pieces in the air while a crowd of Roman men cheers"}
+  armas: {fondo: noche, tipo: escena, p: "Roman conspirators in dark togas whisper in a dark room at night and hide daggers under their togas, one candle on the table"}
+  prestamo: {fondo: noche, tipo: escena, p: "In a dark alley at night a nervous Roman man in a gray toga secretly gives a heavy bag of gold coins to {ciceron}, both look around suspiciously"}
+  niega: {fondo: crema, p: "{ciceron} standing full body shakes his head and says no with one hand raised in front of him, while behind his back his other hand has two fingers crossed"}
+  rie: {fondo: verde, tipo: escena, p: "{ciceron} laughs out loud holding his belly while angry Roman senators in togas point their fingers at him"}
+  villa_lujo: {fondo: verde, tipo: escena, p: "A huge luxurious Roman country villa by the sea with gardens, fountains, white marble Greek statues and columns, servants carry baskets of fruit"}
+  cartas: {fondo: pizarra, tipo: escena, p: "{ciceron} sits at a desk buried under piles of papyrus letters, counting three small coins on the desk with a worried face, an oil lamp"}
+  insula: {fondo: crema, p: "Architecture drawing of one tall ancient Roman apartment building with four floors, small windows, wooden balconies and shops with open doors at street level, empty scene without people, without faces, without arms, without legs"}
+  derrumbe: {fondo: vino, tipo: escena, p: "Architecture drawing of an ancient Roman building with shops that cracks and collapses, big cracks in the walls, falling bricks and a cloud of dust, empty scene without people, without faces, without arms, without legs"}
+  ratones: {fondo: arena, tipo: escena, p: "Many little gray mice walk away in a long line out of the cracked door of an old Roman building, each mouse carries a tiny bundle on its back"}
+  clodio: {fondo: grafito, p: "Portrait from the waist up of {clodio}, arrogant smirk, raising a big papyrus scroll, cut off at the waist by the bottom edge"}
+  ley: {fondo: crema, tipo: escena, p: "{clodio} holds up a big papyrus scroll on a stone platform in the Roman forum in front of a cheering crowd of Roman men"}
+  huye_ciceron: {fondo: noche, tipo: escena, p: "{ciceron} walks sadly out of a big stone city gate at night carrying a small bundle, looking back at the city"}
+  turba: {fondo: noche, tipo: escena, p: "An angry crowd of Roman men with burning torches and hammers marches up a hill at night toward a luxurious mansion with white columns"}
+  templo: {fondo: arena, p: "Architecture drawing of one small round ancient Roman temple with white columns and a small dome, front view, empty scene without people, without faces, without arms, without legs"}
+  lee: {fondo: pizarra, tipo: escena, p: "{ciceron} reads a papyrus scroll in a library full of shelves with scrolls, behind him white marble busts of old bearded Greek philosophers"}
+  pergamino: {fondo: verde, p: "One single old papyrus scroll partly unrolled with a soft golden glow around it, no writing visible, no people"}
+  hijo: {fondo: arena, tipo: escena, p: "A young Roman student in a white tunic sits on the steps of a Greek school with marble columns and reads a long papyrus letter, a bag of coins beside him"}
+  cesar: {fondo: vino, p: "A golden laurel wreath and a Roman dagger lying on white marble steps, no people"}
+  antonio: {fondo: vino, p: "Portrait from the waist up of {antonio}, angry face, pointing his finger at the viewer, cut off at the waist by the bottom edge"}
+  lista_negra: {fondo: noche, tipo: escena, p: "{antonio} writes with a sinister smile on a very long papyrus scroll that rolls down to the floor, by candlelight"}
+  litera: {fondo: verde, tipo: escena, p: "An old man with short gray hair and a white toga with a purple stripe looks calmly out of a wooden Roman litter carried by servants on a forest road while Roman soldiers with swords arrive"}
+  pluma: {fondo: grafito, p: "A broken reed pen and a closed papyrus scroll lying on a stone floor, no people"}
+  insomnio: {fondo: noche, tipo: escena, p: "{ciceron} lies awake in a Roman bed at night with wide open eyes, counting on his fingers with a worried face, moonlight comes from the window"}
+  # --- short de Craso ---
+  craso: {fondo: vino, p: "Portrait from the waist up of {craso}, smug calculating smile, holding a small bag of coins, cut off at the waist by the bottom edge"}
+  roma_fuego: {fondo: vino, tipo: escena, p: "Crowded ancient Roman wooden apartment buildings stuck together, one of them burns with big orange flames and black smoke, Romans run with buckets of water"}
+  albanil: {fondo: arena, p: "One single ancient Roman builder standing full body in a brown tunic, holding a hammer in one hand and a brick in the other, no shield, no sword"}
+  craso_llega: {fondo: noche, tipo: escena, p: "{craso} arrives in front of a burning Roman house with a big group of workers carrying ladders, buckets and tools"}
+  oferta: {fondo: vino, tipo: escena, p: "{craso} smiles and offers a very small bag of coins to a desperate Roman man who cries in front of his burning house"}
+  reconstruye: {fondo: arena, tipo: escena, p: "Many ancient Roman builders in brown tunics rebuild a house with new bricks and wooden beams, {craso} watches proudly with his arms crossed"}
+  panico: {fondo: pizarra, tipo: escena, p: "A worried man in a modern shirt hands the keys of his small house to a calm smiling man in a modern suit who gives him a small envelope, a big red arrow going down on the wall behind them"}
+largo:
+  # 1. La carta (apertura en frío)
+  - {t: "Diciembre del año sesenta y dos antes de Cristo.", plano: escena, im: casa, titulo: "AÑO *62 A. C.* @sesenta", cap: "1. La carta", mover: acercar}
+  - {t: "El abogado más famoso de Roma le escribe una carta a un amigo.", plano: escena, im: escribe, titulo: "UNA *CARTA* @carta"}
+  - {t: "Acaba de comprar la mansión de sus sueños, en la colina de los ricos.", plano: escena, im: palatino, titulo: "LA MANSIÓN *DE SUS SUEÑOS* @sueños"}
+  - {t: "Y le cuenta: debo tanto, que me uniría a una conspiración, si alguien me aceptara.", plano: cita, cita: "Debo tanto que me uniría a una *conspiración*, si alguien me aceptara", autor: "CICERÓN, AÑO 62 A. C.", im: ciceron, fondo: verde}
+  - {t: "Lo curioso es que, un año antes,", plano: cuenta, a: 63, sufijo: " A. C.", sin_puntos: true, en: un año antes, texto: "UN AÑO ANTES", im: catilina, fondo: vino}
+  - {t: "él había salvado a Roma de una conspiración de endeudados.", plano: escena, im: senado, titulo: ["SALVÓ A *ROMA* @salvado", "DE LOS ENDEUDADOS @endeudados"], tam: 84}
+  - {t: "Y cuatro años después, le iban a tumbar esa mansión hasta los cimientos.", plano: escena, im: derribo, titulo: "LE TUMBARÍAN *LA CASA* @tumbar", temblor: cimientos, sonido: "trueno @tumbar"}
+  - {t: "Se llamaba Marco Tulio Cicerón.", plano: retrato, im: ciceron, nombre: "CICERÓN @cicerón", dato: "ABOGADO", sonido: "multitud @cicerón"}
+  - {t: "Hoy te cuento la vida del hombre que ganó fortunas con su voz,", plano: escena, im: orador, titulo: "GANÓ FORTUNAS *CON SU VOZ* @voz"}
+  - {t: "y que aun así vivió casi toda su vida lleno de deudas.", plano: escena, im: aplastado, titulo: "Y VIVIÓ *LLENO DE DEUDAS* @deudas", temblor: deudas}
+  - {t: "Y al final, las cinco reglas de dinero que nos deja su vida.", plano: idea, im: saco, pregunta: cinco reglas, titulo: "*5 REGLAS* DE DINERO @cinco"}
+  # 2. El hombre nuevo
+  - {t: "Cicerón nace en el año ciento seis antes de Cristo,", plano: cuenta, a: 106, en: ciento seis, sufijo: " A. C.", sin_puntos: true, texto: "NACE CICERÓN", im: ciceron, fondo: noche, cap: "2. El hombre nuevo"}
+  - {t: "en Arpino, un pueblo a unos cien kilómetros de Roma.", plano: mapa, centro: [12.9, 41.9], ancho: 7, hacia: [13.1, 41.8], zoom: 1.4, puntos: [{en: [12.5, 41.9], nombre: "ROMA"}, {en: [13.61, 41.65], nombre: "ARPINO @arpino", grande: true}]}
+  - {t: "Su familia tiene dinero, pero no tiene lo que más importa en Roma: un apellido.", plano: balanza, izq: {im: saco, rotulo: "DINERO", en: dinero}, der: {im: busto, rotulo: "APELLIDO", en: apellido}, gana: der, quien: true, fondo: arena}
+  - {t: "Nadie de su familia ha llegado nunca al Senado.", plano: escena, im: desprecio, titulo: "NADIE *EN EL SENADO* @senado"}
+  - {t: "A alguien así lo llaman hombre nuevo, y lo miran por encima del hombro.", plano: escena, im: desprecio, titulo: "«HOMBRE *NUEVO*» @nuevo", mover: acercar, foco: [0.5, 0.35]}
+  - {t: "Y decide que lo que no le dio la cuna, se lo dará la voz.", plano: escena, im: practica, titulo: "LO QUE NO LE DIO *LA CUNA* @cuna"}
+  - {t: "Estudia leyes en Roma, y después viaja a Atenas y a Rodas,", plano: mapa, centro: [20, 39.5], ancho: 22, puntos: [{en: [12.5, 41.9], nombre: "ROMA"}, {en: [23.73, 37.98], nombre: "ATENAS @atenas"}, {en: [28.22, 36.43], nombre: "RODAS @rodas"}], flechas: [{de: [12.5, 41.9], a: [23.73, 37.98], en: atenas}, {de: [23.73, 37.98], a: [28.22, 36.43], en: rodas}]}
+  - {t: "a aprender de los mejores maestros de Grecia.", plano: escena, im: lee, titulo: "LOS MEJORES *MAESTROS* @maestros"}
+  - {t: "Vuelve convertido en el mejor orador de su tiempo.", plano: escena, im: orador, titulo: "EL MEJOR *ORADOR* @orador", sonido: "multitud @orador"}
+  - {t: "Y aquí viene algo clave: en Roma, una ley le prohibía al abogado cobrar.", plano: escena, im: abogado, titulo: "PROHIBIDO *COBRAR* @cobrar", sello: {texto: "LEY CINCIA @ley", x: 0.8, y: 0.3, tam: 60}}
+  # 3. El abogado que no cobraba
+  - {t: "Su primer caso grande parece un suicidio.", plano: idea, im: juicio, pregunta: suicidio, titulo: "SU PRIMER *GRAN CASO* @caso", cap: "3. El abogado que no cobraba"}
+  - {t: "Defiende a un hombre acusado de matar a su propio padre.", plano: escena, im: juicio, titulo: "ACUSADO DE *MATAR A SU PADRE* @padre"}
+  - {t: "Y detrás de la acusación está un protegido de Sila, el dictador más temido de Roma.", plano: retrato, im: sila, nombre: "SILA @sila", dato: "DICTADOR @dictador", lado: izq}
+  - {t: "Cicerón gana el caso, y toda Roma empieza a hablar de él.", plano: escena, im: aclaman, titulo: "*GANA* @gana", sonido: "multitud @gana"}
+  - {t: "Años después acusa a Verres, el gobernador de Sicilia.", plano: retrato, im: verres, nombre: "VERRES @verres", dato: "GOBERNADOR DE SICILIA @sicilia"}
+  - {t: "Le reclama haberle robado a la isla cuarenta millones de sestercios.", plano: cuenta, im: saco, a: 40000000, en: cuarenta millones, texto: "SESTERCIOS ROBADOS", nota: "Cifra de la acusación de Cicerón"}
+  - {t: "Presenta tantas pruebas que Verres huye de Roma antes de que termine el juicio.", plano: escena, im: verres_huye, titulo: "*HUYE* @huye", sonido: "aire @huye"}
+  - {t: "Pero si no podía cobrar, ¿de qué vivía Cicerón?", plano: idea, im: bolsa, pregunta: vivía, titulo: "¿DE QUÉ *VIVÍA*? @vivía"}
+  - {t: "De favores, de regalos, y sobre todo de herencias.", plano: lista, puntos: ["FAVORES @favores", "REGALOS @regalos", "HERENCIAS @herencias"], quien: true, fondo: verde}
+  - {t: "Los clientes agradecidos le dejaban dinero en su testamento.", plano: escena, im: testamento, titulo: "EN SU *TESTAMENTO* @testamento", sonido: "monedas @dinero"}
+  - {t: "Él mismo contó que así recibió más de veinte millones de sestercios.", plano: cuenta, im: saco, a: 20000000, prefijo: "+", en: veinte millones, texto: "SESTERCIOS EN HERENCIAS", nota: "Cicerón, Filípica II"}
+  - {t: "Pero fíjate en el problema: era dinero que llegaba cuando llegaba.", plano: barras, barras: [{valor: 9, rotulo: "AÑO 1"}, {valor: 1, rotulo: "AÑO 2"}, {valor: 6, rotulo: "AÑO 3"}, {valor: 0.5, rotulo: "AÑO 4", en: cuando llegaba}], titulo: "LLEGABA *CUANDO LLEGABA* @problema"}
+  - {t: "Nunca sabía cuánto iba a tener el año siguiente. Y gastaba como si lo supiera.", plano: escena, im: gasta, titulo: "GASTABA *COMO SI LO SUPIERA* @gastaba", sonido: "monedas @gastaba"}
+  - {t: "Y ese error lo iba a perseguir toda la vida.", plano: escena, im: sombra, titulo: "LO IBA A *PERSEGUIR* @perseguir"}
+  # 4. La conspiración de los endeudados
+  - {t: "En el año sesenta y tres antes de Cristo, Cicerón llega a lo más alto: es cónsul.", plano: archivo, archivo: "File:Cicero Denounces Catiline in the Roman Senate by Cesare Maccari.png", pie: "CICERÓN EN EL SENADO · FRESCO DE MACCARI, SIGLO XIX", titulo: "CÓNSUL: EL CARGO *MÁS ALTO* @cónsul", fondo: grafito, cap: "4. La conspiración de los endeudados"}
+  - {t: "El primero de su familia. El hombre nuevo al que miraban por encima del hombro.", plano: escena, im: desprecio, titulo: "*EL PRIMERO* DE SU FAMILIA @primero", tachar: {en: hombro, x: 0.5, y: 0.35}}
+  - {t: "Y ese mismo año aparece Catilina, un noble arruinado.", plano: retrato, im: catilina, nombre: "CATILINA @catilina", dato: "NOBLE ARRUINADO @arruinado"}
+  - {t: "Catilina debe una fortuna, igual que muchos de sus amigos.", plano: escena, im: deudores, titulo: "DEBEN *UNA FORTUNA* @fortuna"}
+  - {t: "Y les promete a todos una solución mágica: borrar todas las deudas.", plano: escena, im: borrar, titulo: "*BORRAR* LAS DEUDAS @borrar", sonido: "crujido @borrar"}
+  - {t: "Y si no lo consigue con votos, lo hará con las armas.", plano: escena, im: armas, titulo: "CON *LAS ARMAS* @armas"}
+  - {t: "Cicerón descubre el plan, y en el Senado, delante de él, le dice:", plano: escena, im: senado, titulo: "EN EL *SENADO* @senado", mover: der}
+  - {t: "¿Hasta cuándo, Catilina, vas a abusar de nuestra paciencia?", plano: cita, cita: "¿Hasta cuándo, Catilina, abusarás de nuestra *paciencia*?", autor: "CICERÓN, AÑO 63 A. C.", im: ciceron, fondo: vino}
+  - {t: "Catilina huye de Roma, y cinco de sus cómplices son ejecutados sin juicio.", plano: fichas, im: armas, fichas: ["5 CÓMPLICES @cinco", "SIN JUICIO @juicio"], titulo: "*EJECUTADOS* @ejecutados"}
+  - {t: "Y a Cicerón lo llaman padre de la patria.", plano: escena, im: aclaman, titulo: "«PADRE DE *LA PATRIA*» @patria", sonido: "multitud @padre"}
+  - {t: "Recuerda esas dos palabras, sin juicio, porque le van a costar carísimo.", plano: fichas, im: senado, fichas: ["SIN JUICIO @palabras"], titulo: "LE VA A COSTAR *CARÍSIMO* @carísimo"}
+  # 5. La casa de Craso
+  - {t: "Ahora Cicerón es el hombre del momento, y quiere una casa a su altura.", plano: idea, im: casa, pregunta: casa, titulo: "UNA CASA *A SU ALTURA* @altura", fondo: pizarra, cap: "5. La casa de Craso"}
+  - {t: "No en cualquier parte: en el Palatino, la colina donde viven los más ricos.", plano: escena, im: palatino, titulo: ["EL *PALATINO* @palatino", "LA COLINA DE LOS RICOS @colina"]}
+  - {t: "La casa que quiere es de Craso, el hombre más rico de Roma.", plano: escena, im: trato, titulo: "LA CASA DE *CRASO* @craso", sonido: "monedas @casa"}
+  - {t: "Precio: tres millones y medio de sestercios.", plano: cuenta, im: casa, a: 3500000, en: sestercios, texto: "SESTERCIOS", fondo: noche}
+  - {t: "Para que te hagas una idea, un soldado ganaba unos cuatrocientos cincuenta al año.", plano: retrato, im: soldado, nombre: "450 @cuatrocientos cincuenta", dato: "SESTERCIOS AL AÑO @al año", nota: "Paga aproximada de un legionario antes de César"}
+  - {t: "Tendría que trabajar más de siete mil años para pagar esa casa.", plano: cuenta, im: soldado_viejo, a: 7000, prefijo: "+", en: siete mil, texto: "AÑOS DE TRABAJO"}
+  - {t: "Y Cicerón, con todas sus herencias, tampoco tenía ese dinero.", plano: escena, im: bolsa, titulo: "NO LE *ALCANZA* @tampoco", sonido: "aire @dinero"}
+  - {t: "Así que hace algo que hoy nos suena muy conocido: lo pide prestado.", plano: suma, titulo: "LO PIDE *PRESTADO* @prestado", piezas: [{im: saco, rotulo: "DEUDA"}, "+", {im: saco, rotulo: "DEUDA"}, "+", {im: saco, rotulo: "DEUDA"}, "=", {im: casa, en: prestado}], fondo: arena, sonido: "monedas @prestado"}
+  - {t: "Entre otros, a Publio Sila, un hombre al que estaba defendiendo en un juicio.", plano: escena, im: prestamo, titulo: "UN *PRÉSTAMO* SECRETO @sila"}
+  - {t: "Le presta dos millones de sestercios, en secreto.", plano: cuenta, im: saco, a: 2000000, en: dos millones, texto: "SESTERCIOS EN SECRETO", fondo: noche}
+  - {t: "Cuando corre el rumor, Cicerón lo niega: dice que no piensa comprar ninguna casa.", plano: escena, im: niega, titulo: "«NO PIENSO *COMPRAR*» @niega"}
+  - {t: "Y cuando la compra y se lo echan en cara, se ríe y responde:", plano: escena, im: rie, titulo: "*SE RÍE* @ríe", sonido: "multitud @cara"}
+  - {t: "un buen padre de familia niega que va a comprar lo que quiere comprar.", plano: cita, cita: "Un buen padre de familia *niega* que va a comprar lo que quiere comprar", autor: "CICERÓN, SEGÚN AULO GELIO", im: niega, fondo: crema}
+  - {t: "Y entonces escribe la broma del principio, la de la conspiración.", plano: escena, im: escribe, titulo: "LA *BROMA* @broma", sello: {texto: "AÑO 62 A. C. @principio", x: 0.8, y: 0.3}, mover: acercar}
+  - {t: "Piensa en lo que acaba de pasar.", plano: idea, im: aplastado, pregunta: piensa, titulo: "*PIENSA* @piensa"}
+  - {t: "El hombre que salvó a Roma de los endeudados se acaba de convertir en uno de ellos.", plano: balanza, izq: {im: deudores, rotulo: "LOS ENDEUDADOS", en: endeudados}, der: {im: aplastado, rotulo: "CICERÓN", en: uno de ellos}, gana: igual, fondo: grafito}
+  - {t: "Y no por necesidad. Por apariencia.", plano: escena, im: mirones, titulo: "POR *APARIENCIA* @apariencia"}
+  # 6. Villas, tiendas y ratones
+  - {t: "Y la mansión del Palatino no es lo único que tiene.", plano: escena, im: villa_lujo, titulo: "NO ES *LO ÚNICO* @único", cap: "6. Villas, tiendas y ratones", mover: izq}
+  - {t: "Cicerón llega a tener villas en Túsculo, en Formia, en Pompeya, en Cumas…", plano: mapa, centro: [13.5, 41.3], ancho: 4.6, hacia: [13.6, 41.2], zoom: 1.3, puntos: [{en: [12.5, 41.9], nombre: "ROMA"}, {en: [12.72, 41.8], nombre: "TÚSCULO @túsculo"}, {en: [13.6, 41.26], nombre: "FORMIA @formia"}, {en: [14.05, 40.85], nombre: "CUMAS @cumas"}, {en: [14.49, 40.75], nombre: "POMPEYA @pompeya"}]}
+  - {t: "Cada una con jardines, estatuas griegas y gente para mantenerla.", plano: escena, im: villa_lujo, titulo: "JARDINES, *ESTATUAS*… @estatuas", mover: acercar}
+  - {t: "Y en sus cartas se queja una y otra vez de que no le alcanza el dinero.", plano: escena, im: cartas, titulo: "NO LE *ALCANZA* @alcanza"}
+  - {t: "También tiene edificios en Roma para alquilar.", plano: escena, im: insula, titulo: "EDIFICIOS *PARA ALQUILAR* @alquilar"}
+  - {t: "Un día, dos de sus tiendas se derrumban, y las demás se agrietan.", plano: escena, im: derrumbe, titulo: "SE *DERRUMBAN* @derrumban", temblor: derrumban, sonido: "crujido @derrumban"}
+  - {t: "Y él le escribe a un amigo: se fueron los inquilinos, y hasta los ratones.", plano: escena, im: ratones, titulo: "Y HASTA *LOS RATONES* @ratones"}
+  - {t: "Así vivía el abogado más famoso de Roma:", plano: escena, im: villa_lujo, titulo: "*ASÍ* VIVÍA @así", mover: alejar}
+  - {t: "con ingresos que iban y venían, y gastos que nunca bajaban.", plano: balanza, izq: {im: saco, rotulo: "INGRESOS QUE VAN Y VIENEN", en: ingresos}, der: {im: casa, rotulo: "GASTOS QUE NUNCA BAJAN", en: gastos}, gana: der, quien: true, fondo: noche}
+  - {t: "Y quédate, porque ahora viene el día en que le tumbaron la casa.", plano: idea, im: derribo, pregunta: tumbaron, titulo: "EL DÍA QUE *LE TUMBARON LA CASA* @tumbaron"}
+  # 7. El día que le tumbaron la casa
+  - {t: "Cicerón tiene un enemigo mortal.", plano: idea, im: clodio, pregunta: enemigo, titulo: "UN ENEMIGO *MORTAL* @mortal", cap: "7. El día que le tumbaron la casa"}
+  - {t: "Clodio, un político joven, rico y muy popular.", plano: retrato, im: clodio, nombre: "CLODIO @clodio", dato: "JOVEN, RICO, POPULAR @popular"}
+  - {t: "En el año cincuenta y ocho, Clodio aprueba una ley con nombre y apellido:", plano: escena, im: ley, titulo: "UNA LEY *CON NOMBRE Y APELLIDO* @apellido"}
+  - {t: "el que haya matado a un ciudadano romano sin juicio, será desterrado.", plano: cita, cita: "El que haya matado a un ciudadano romano *sin juicio* será desterrado", autor: "LEY DE CLODIO, AÑO 58 A. C.", im: clodio, fondo: grafito}
+  - {t: "Sin juicio. Las dos palabras de cinco años atrás.", plano: fichas, im: senado, fichas: ["SIN JUICIO @juicio"], circulo: {en: palabras, x: 0.5, y: 0.5, r: 0.2}, titulo: "*5 AÑOS* DESPUÉS @cinco"}
+  - {t: "Cicerón huye de Roma antes de que lo juzguen.", plano: escena, im: huye_ciceron, titulo: "*HUYE* DE ROMA @huye"}
+  - {t: "Y la gente de Clodio va directo a su mansión del Palatino.", plano: escena, im: turba, titulo: "VAN POR *SU MANSIÓN* @mansión", sonido: "multitud @gente"}
+  - {t: "La saquean, la queman y la derriban.", plano: escena, im: derribo, titulo: "SAQUEADA, QUEMADA, *DERRIBADA* @derriban", temblor: derriban, sonido: "trueno @derriban"}
+  - {t: "Y en el terreno, Clodio levanta un templo a la Libertad,", plano: escena, im: templo, titulo: "UN TEMPLO *A LA LIBERTAD* @libertad"}
+  - {t: "para que nadie pueda volver a construir ahí.", plano: escena, im: templo, titulo: "*NADIE* PUEDE RECONSTRUIR @nadie", mover: acercar}
+  - {t: "También destrozan sus villas de Túsculo y de Formia.", plano: fichas, im: villa_lujo, fichas: ["TÚSCULO @túsculo", "FORMIA @formia"], tachar: destrozan}
+  - {t: "Año y medio después, Cicerón vuelve a Roma entre aplausos.", plano: escena, im: aclaman, titulo: "VUELVE *ENTRE APLAUSOS* @aplausos", sonido: "multitud @aplausos"}
+  - {t: "El Senado le paga por la casa dos millones de sestercios.", plano: cuenta, im: casa, a: 2000000, en: dos millones, texto: "POR LA CASA", fondo: noche}
+  - {t: "Le había costado tres millones y medio. Y se queja de que es poquísimo.", plano: barras, barras: [{valor: 3.5, rotulo: "LE COSTÓ", texto: "3.500.000", en: costado}, {valor: 2, rotulo: "LE PAGARON", texto: "2.000.000", en: poquísimo}], titulo: "*POQUÍSIMO* @poquísimo"}
+  - {t: "La casa que compró para que lo vieran, se la tumbaron para humillarlo delante de todos.", plano: escena, im: mirones, titulo: "PARA *HUMILLARLO* @humillarlo", mover: acercar}
+  # 8. La frase que vale oro
+  - {t: "Pero aquí está la paradoja de Cicerón.", plano: idea, im: aplastado, pregunta: paradoja, titulo: "LA *PARADOJA* @paradoja", cap: "8. La frase que vale oro"}
+  - {t: "El mismo hombre que vivió lleno de deudas", plano: escena, im: sombra, titulo: "LLENO *DE DEUDAS* @deudas", mover: acercar}
+  - {t: "escribió algunas de las frases más sabias sobre el dinero.", plano: escena, im: escribe, titulo: "LAS FRASES *MÁS SABIAS* @sabias"}
+  - {t: "Él no se decía estoico, pero admiraba a los estoicos,", plano: escena, im: lee, titulo: "ADMIRABA A *LOS ESTOICOS* @admiraba"}
+  - {t: "y fue el que llevó sus ideas del griego al latín, para que las leyera toda Roma.", plano: mapa, centro: [18, 40], ancho: 20, puntos: [{en: [23.73, 37.98], nombre: "ATENAS"}, {en: [12.5, 41.9], nombre: "ROMA", grande: true}], flechas: [{de: [23.73, 37.98], a: [12.5, 41.9], en: latín}], titulo: "DEL GRIEGO *AL LATÍN* @latín"}
+  - {t: "En uno de esos libros dejó una frase que vale oro:", plano: escena, im: pergamino, titulo: "UNA FRASE QUE *VALE ORO* @oro"}
+  - {t: "no entienden los hombres qué gran renta es la austeridad.", plano: cita, cita: "No entienden los hombres qué gran *renta* es la austeridad", autor: "CICERÓN, PARADOJAS DE LOS ESTOICOS", im: ciceron, fondo: verde}
+  - {t: "Es decir: cada moneda que no gastas es una moneda que ganas, sin trabajar más.", plano: suma, piezas: [{im: saco, rotulo: "LO QUE NO GASTAS", en: no gastas}, "=", {im: saco, rotulo: "LO QUE GANAS", en: ganas}], fondo: arena}
+  - {t: "Y a su hijo, que estudiaba en Atenas, le escribió un libro entero.", plano: escena, im: hijo, titulo: "UN LIBRO *PARA SU HIJO* @hijo"}
+  - {t: "Se llama Sobre los deberes.", plano: escena, im: escribe, titulo: "«SOBRE *LOS DEBERES*» @deberes", mover: acercar}
+  - {t: "Ahí le dice que el dinero se gana sin deshonra,", plano: escena, im: hijo, titulo: "SE GANA *SIN DESHONRA* @deshonra", mover: acercar}
+  - {t: "se cuida con atención, y se aumenta gastando poco.", plano: lista, puntos: ["GANARLO SIN DESHONRA", "CUIDARLO @cuida", "AUMENTARLO GASTANDO POCO @aumenta"], quien: true, fondo: verde}
+  - {t: "Sabía perfectamente lo que había que hacer. Lo difícil era hacerlo.", plano: balanza, izq: {im: pergamino, rotulo: "SABERLO", en: sabía}, der: {im: aplastado, rotulo: "HACERLO", en: difícil}, gana: der, fondo: pizarra}
+  # 9. El final de Cicerón
+  - {t: "En el año cuarenta y cuatro asesinan a Julio César.", plano: escena, im: cesar, titulo: "AÑO *44 A. C.* @cuarenta", cap: "9. El final", sonido: "golpe @asesinan"}
+  - {t: "Y el hombre fuerte de Roma pasa a ser Marco Antonio.", plano: retrato, im: antonio, nombre: "MARCO ANTONIO @antonio", dato: "EL HOMBRE FUERTE @fuerte"}
+  - {t: "Cicerón, con sesenta y dos años, lo ataca con catorce discursos: las Filípicas.", plano: cuenta, im: orador, a: 14, en: catorce, texto: "DISCURSOS CONTRA ANTONIO"}
+  - {t: "Cuando Antonio pacta con Octavio,", plano: fichas, fichas: ["ANTONIO @antonio", "OCTAVIO @octavio"], titulo: "UN *PACTO* @pacta", fondo: vino}
+  - {t: "pone el nombre de Cicerón en la lista de los condenados.", plano: escena, im: lista_negra, titulo: "LA LISTA *DE LOS CONDENADOS* @lista"}
+  - {t: "Lo alcanzan en diciembre del año cuarenta y tres, cerca de su villa de Formia.", plano: mapa, centro: [13.2, 41.5], ancho: 4, puntos: [{en: [12.5, 41.9], nombre: "ROMA"}, {en: [13.6, 41.26], nombre: "FORMIA @formia", grande: true}], titulo: "DICIEMBRE, *43 A. C.* @diciembre"}
+  - {t: "Y el oficial que lo mata es un hombre al que él había defendido en un juicio.", plano: escena, im: litera, titulo: "LO HABÍA *DEFENDIDO* @defendido"}
+  - {t: "Le cortan la cabeza y las manos, las manos que escribieron contra Antonio.", plano: escena, im: pluma, titulo: "LAS MANOS QUE *ESCRIBIERON* @escribieron"}
+  - {t: "Tenía sesenta y tres años.", plano: cuenta, a: 63, en: sesenta y tres, texto: "AÑOS", im: busto, fondo: grafito}
+  # 10. Las cinco reglas de Cicerón
+  - {t: "Ahora sí: ¿qué nos deja Cicerón sobre el dinero?", plano: idea, im: saco, pregunta: deja, titulo: "¿QUÉ *NOS DEJA*? @deja", cap: "10. Las cinco reglas de Cicerón"}
+  - {t: "Cinco reglas sacadas de su vida. No son asesoría personal: son lecciones de la historia.", plano: fichas, fichas: ["1", "2", "3", "4", "5"], titulo: "*5 REGLAS* @cinco", nota: "Lecciones de la historia, no asesoría financiera personal", fondo: verde}
+  - {t: "Regla uno: lo que compras para que te vean, lo pagas dos veces.", plano: balanza, quien: true, izq: {im: casita, rotulo: "PARA VIVIR", en: compras}, der: {im: casa, rotulo: "PARA QUE TE VEAN", en: vean}, gana: der, titulo: "REGLA 1: LO PAGAS *DOS VECES* @dos veces", fondo: noche}
+  - {t: "Una vez con dinero, y otra con tu tranquilidad.", plano: escena, im: insomnio, titulo: "Y CON TU *TRANQUILIDAD* @tranquilidad"}
+  - {t: "La mansión del Palatino le costó tres millones y medio, y años de deudas.", plano: escena, im: aplastado, titulo: "AÑOS *DE DEUDAS* @años", mover: acercar}
+  - {t: "Regla dos: si tus ingresos van y vienen, tus gastos no pueden quedarse fijos.", plano: barras, barras: [{valor: 9, rotulo: "AÑO 1"}, {valor: 2, rotulo: "AÑO 2"}, {valor: 7, rotulo: "AÑO 3"}, {valor: 1, rotulo: "AÑO 4", en: fijos}], titulo: "REGLA 2: INGRESOS QUE *VAN Y VIENEN* @ingresos"}
+  - {t: "Cicerón vivía de herencias, y gastaba como si cada año fuera a llegar una.", plano: escena, im: testamento, titulo: "COMO SI *SIEMPRE* LLEGARA @llegar", mover: acercar}
+  - {t: "Cuando el dinero es irregular, se vive con lo del peor año, no con lo del mejor.", plano: balanza, izq: {im: casita, rotulo: "EL PEOR AÑO", en: peor}, der: {im: casa, rotulo: "EL MEJOR AÑO", en: mejor}, gana: izq, fondo: pizarra}
+  - {t: "Regla tres: no te mientas sobre lo que compras.", plano: escena, im: niega, titulo: "REGLA 3: *NO TE MIENTAS* @mientas"}
+  - {t: "Cicerón negó en público que iba a comprar la casa, y después se rió.", plano: escena, im: rie, titulo: "LO NEGÓ… *Y SE RIÓ* @rió", mover: acercar}
+  - {t: "Antes de una compra grande, escribe cuánto cuesta,", plano: escena, im: escribe, titulo: "ESCRIBE *CUÁNTO CUESTA* @cuesta"}
+  - {t: "y de dónde va a salir cada moneda.", plano: suma, piezas: [{im: saco, rotulo: "AHORRO", en: dónde}, "+", {im: saco, rotulo: "INGRESOS", en: salir}, "=", {im: casa, rotulo: "PRECIO", en: moneda}], fondo: arena}
+  - {t: "Regla cuatro: gastar poco también es una renta.", plano: escena, im: pergamino, titulo: "REGLA 4: GASTAR POCO *ES UNA RENTA* @renta"}
+  - {t: "Lo escribió él mismo, y fue la regla que menos cumplió.", plano: escena, im: cartas, titulo: "LA QUE *MENOS CUMPLIÓ* @cumplió"}
+  - {t: "Cada gasto que recortas te paga todos los meses, sin que tengas que trabajar más.", plano: cuenta, im: saco, repite: 12, a: 12, en: todos los meses, texto: "PAGOS AL AÑO, SIN TRABAJAR MÁS"}
+  - {t: "Regla cinco: lo que construyes para presumir se puede derribar. Lo que aprendes, no.", plano: escena, im: derribo, titulo: ["REGLA 5", "LO QUE APRENDES *NO SE DERRIBA* @aprendes"]}
+  - {t: "A Cicerón le tumbaron la casa. Pero sus libros siguen en pie, dos mil años después.", plano: balanza, izq: {im: casa, rotulo: "LA CASA: DERRIBADA", en: tumbaron}, der: {im: pergamino, rotulo: "SUS LIBROS: 2.000 AÑOS", en: libros}, gana: der, fondo: verde}
+  - {t: "Se conservan cientos de sus cartas, y por ellas sabemos hasta de sus deudas.", plano: escena, im: cartas, titulo: "CIENTOS DE *CARTAS* @cartas", mover: alejar}
+  # 11. Nada que aparentar (cierre)
+  - {t: "Resumamos: Cicerón fue el hombre nuevo que llegó a lo más alto con su voz,", plano: retrato, im: ciceron, nombre: "CICERÓN", dato: "EL HOMBRE NUEVO @nuevo", cap: "11. La casa y los libros"}
+  - {t: "el abogado que no podía cobrar y vivía de herencias,", plano: escena, im: testamento, titulo: "VIVÍA *DE HERENCIAS* @herencias"}
+  - {t: "el que salvó a Roma de los endeudados y se endeudó por una mansión,", plano: escena, im: senado, titulo: "Y SE ENDEUDÓ *POR UNA MANSIÓN* @mansión", mover: der}
+  - {t: "y el que escribió que gastar poco es la mejor renta.", plano: escena, im: pergamino, titulo: "GASTAR POCO, *LA MEJOR RENTA* @renta"}
+  - {t: "Sabía la regla. Le faltó cumplirla.", plano: escena, im: bolsa, titulo: "LE FALTÓ *CUMPLIRLA* @cumplirla"}
+  - {t: "Y cuéntame en los comentarios: ¿qué has comprado alguna vez solo para que te vieran? Te leo.", plano: idea, im: casa, pregunta: vieran, titulo: "¿QUÉ COMPRASTE *PARA QUE TE VIERAN*? @vieran", fondo: pizarra}
+shorts:
+  - titulo: "Su casa costaba 7.000 años de sueldo… y la pagó con DEUDAS 🏛️ #shorts"
+    descripcion: |-
+      En diciembre del año 62 a. C., Cicerón, el abogado más famoso de Roma, le compró a Craso una mansión en el Palatino por 3.500.000 sestercios (Cartas a los familiares 5.6). Un legionario ganaba unos 450 sestercios al año. Un año antes, Cicerón había salvado a Roma de la conspiración de Catilina, que prometía borrar las deudas. Para comprar la casa pidió dinero prestado, y en una carta bromeó: «debo tanto que me uniría a una conspiración, si alguien me aceptara». Cuatro años después le tumbaron la casa.
+
+      ▶️ La vida de Cicerón completa: {LARGO}
+
+      💬 ¿Tú comprarías algo así solo para que te vean? Comenta.
+
+      #shorts #estoicismo #ciceron #roma #deudas
+    etiquetas: [cicerón, roma antigua, deudas, estoicismo, finanzas personales, shorts]
+    gancho: "7.000 AÑOS POR UNA CASA"
+    refiere_largo: true
+    publicar_en: "2026-12-16T17:00:00-05:00"
+    planos:
+      - {t: "Un soldado romano tendría que trabajar", plano: cuenta, im: soldado_viejo, a: 7000, prefijo: "+", texto: "AÑOS", en: trabajar}
+      - {t: "siete mil años para pagar esta casa.", plano: cuenta, im: casa, a: 3500000, texto: "SESTERCIOS", en: pagar, fondo: noche}
+      - {t: "Y el dueño ni siquiera tenía el dinero.", plano: escena, im: bolsa, titulo: "NO TENÍA *EL DINERO* @dinero"}
+      - {t: "Era Cicerón, el abogado más famoso de Roma.", plano: retrato, im: ciceron, nombre: "CICERÓN @cicerón", dato: "ABOGADO @abogado"}
+      - {t: "Había salvado a la ciudad de una conspiración,", plano: escena, im: senado, titulo: "SALVÓ A *ROMA* @salvado"}
+      - {t: "y quería una casa a su altura.", plano: escena, im: mirones, titulo: "A *SU ALTURA* @altura"}
+      - {t: "Un soldado ganaba unos cuatrocientos cincuenta al año.", plano: versus, izq: {im: soldado, cifra: "450 AL AÑO"}, der: {im: casa, cifra: "3.500.000", en: al año}, fondo: crema}
+      - {t: "¿Qué hizo? La compró con dinero prestado.", plano: suma, piezas: [{im: saco, rotulo: "PRESTADO", en: qué hizo}, "+", {im: saco, rotulo: "PRESTADO", en: la compró}, "=", {im: casa, en: prestado}], fondo: arena}
+      - {t: "Un año antes, los endeudados eran sus enemigos.", plano: escena, im: senado, mover: der, titulo: "LOS ENDEUDADOS ERAN *ELLOS* @endeudados", fondo: crema}
+      - {t: "Ahora el endeudado era él.", plano: escena, im: aplastado, titulo: "AHORA ERA *ÉL* @era él", temblor: era él}
+      - {t: "Y en una carta se rió de sí mismo:", plano: escena, im: escribe, titulo: "SU *CARTA* @carta"}
+      - {t: "debo tanto, que me uniría a una conspiración.", plano: cita, cita: "Debo tanto que me uniría a una *conspiración*", autor: "CICERÓN", im: ciceron, fondo: verde}
+      - {t: "Cuatro años después le tumbaron la casa.", plano: escena, im: derribo, titulo: "LE TUMBARON *LA CASA* @tumbaron", temblor: casa}
+      - {t: "¿Tú comprarías algo así solo para que te vean?", plano: balanza, izq: {im: casita, rotulo: "VIVIR"}, der: {im: casa, rotulo: "QUE TE VEAN", en: te vean}, gana: der, fondo: noche, titulo: "¿TÚ *LO HARÍAS*?"}
+      - {t: "Porque para pagar un lujo así…", plano: idea, im: casa, pregunta: así, fondo: pizarra}
+  - titulo: "El más RICO de Roma compraba casas… mientras se quemaban 🔥 #shorts"
+    descripcion: |-
+      Marco Licinio Craso fue el hombre más rico de Roma. Según cuenta Plutarco (Vida de Craso, 2), en una ciudad donde los incendios y los derrumbes eran constantes, Craso compró más de quinientos esclavos que eran albañiles y constructores. Cuando una casa ardía, les compraba a los dueños la casa en llamas y las de al lado, a precio de miedo; después las reconstruía. Así llegó a ser dueño de buena parte de Roma. La lección sigue viva: en cada crisis, el que vende con miedo vende barato.
+
+      💬 ¿Alguna vez vendiste algo con prisa y te arrepentiste? Comenta.
+
+      #shorts #finanzas #dinero #inversion #roma
+    etiquetas: [craso, marco licinio craso, el hombre más rico de roma, psicología del dinero, vender en pánico, inversión, finanzas personales, historia del dinero, shorts]
+    gancho: "CASAS EN LLAMAS"
+    lista: psicologia
+    publicar_en: "2026-12-16T09:00:00-05:00"
+    planos:
+      - {t: "El más rico de Roma compraba casas", plano: escena, im: oferta, sonido: "fuego @casas"}
+      - {t: "mientras se quemaban, y casi gratis.", plano: escena, im: roma_fuego, titulo: "*CASI GRATIS* @gratis"}
+      - {t: "Así se quedó con buena parte de la ciudad.", plano: escena, im: palatino, titulo: "*MEDIA ROMA* @ciudad"}
+      - {t: "En Roma, los incendios eran constantes.", plano: escena, im: roma_fuego, titulo: "INCENDIOS *CONSTANTES* @constantes", mover: acercar}
+      - {t: "Craso tenía más de quinientos albañiles y constructores.", plano: cuenta, im: albanil, repite: 50, a: 500, prefijo: "+", en: quinientos, texto: "CONSTRUCTORES"}
+      - {t: "Cuando una casa ardía, llegaba con su gente", plano: escena, im: craso_llega, titulo: "*LLEGABA* CON SU GENTE @llegaba"}
+      - {t: "y le ofrecía al dueño comprársela, ahí mismo, por casi nada.", plano: escena, im: oferta, titulo: "*POR CASI NADA* @nada", sonido: "monedas @ofrecía"}
+      - {t: "El dueño, desesperado, vendía. Y los vecinos también.", plano: retrato, im: craso, nombre: "CRASO @dueño", dato: "EL MÁS RICO DE ROMA @vecinos"}
+      - {t: "Después, sus constructores levantaban todo otra vez… y ahora era suyo.", plano: escena, im: reconstruye, titulo: "Y AHORA *ERA SUYO* @suyo"}
+      - {t: "No ganó con el fuego, ganó con el miedo.", plano: balanza, izq: {im: roma_fuego, rotulo: "EL FUEGO", en: fuego}, der: {im: oferta, rotulo: "EL MIEDO", en: miedo}, gana: der, fondo: noche}
+      - {t: "Porque el que vende con miedo, vende barato.", plano: escena, im: oferta, titulo: "VENDE CON MIEDO, *VENDE BARATO* @barato", mover: acercar}
+      - {t: "Y en cada crisis pasa lo mismo: alguien vende en pánico,", plano: escena, im: panico, titulo: "*EN PÁNICO* @pánico"}
+      - {t: "y otro, con calma, le compra.", plano: escena, im: panico, titulo: "OTRO, *CON CALMA* @calma", mover: acercar, foco: [0.65, 0.5]}
+      - {t: "¿Tú has vendido algo con prisa y luego te arrepentiste?", plano: idea, im: saco, pregunta: prisa, titulo: "¿VENDISTE *CON PRISA*? @prisa", fondo: pizarra}
+      - {t: "Porque el hombre más rico de Roma compraba casas…", plano: escena, im: craso_llega, titulo: "*¿TÚ LE VENDERÍAS?* @casas"}

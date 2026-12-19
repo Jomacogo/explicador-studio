@@ -1,0 +1,18 @@
+# Motor de voz para tarjetas AMD (ROCm 7.2.1 en Windows 11, Python 3.12). SIN PROBAR en una tarjeta de verdad.
+# PyTorch sale de la guía oficial de AMD (ver motores/imagen/requisitos-rocm.txt); lo demás, igual que en NVIDIA.
+# Whisper (ctranslate2) no tiene versión para AMD en Windows: revisa la voz en el procesador.
+https://repo.radeon.com/rocm/windows/rocm-rel-7.2.1/rocm_sdk_core-7.2.1-py3-none-win_amd64.whl
+https://repo.radeon.com/rocm/windows/rocm-rel-7.2.1/rocm_sdk_devel-7.2.1-py3-none-win_amd64.whl
+https://repo.radeon.com/rocm/windows/rocm-rel-7.2.1/rocm_sdk_libraries_custom-7.2.1-py3-none-win_amd64.whl
+https://repo.radeon.com/rocm/windows/rocm-rel-7.2.1/rocm-7.2.1.tar.gz
+https://repo.radeon.com/rocm/windows/rocm-rel-7.2.1/torch-2.9.1%2Brocm7.2.1-cp312-cp312-win_amd64.whl
+https://repo.radeon.com/rocm/windows/rocm-rel-7.2.1/torchaudio-2.9.1%2Brocm7.2.1-cp312-cp312-win_amd64.whl
+qwen-tts==0.1.1
+faster-whisper==1.2.1
+ctranslate2==4.9.2
+transformers==4.57.3
+accelerate==1.12.0
+librosa==1.0.1
+soundfile==0.14.0
+num2words==0.5.14
+numpy==2.5.5

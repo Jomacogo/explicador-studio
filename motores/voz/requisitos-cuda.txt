@@ -1,0 +1,12 @@
+# Motor de voz para tarjetas NVIDIA (CUDA 12.8). Versiones probadas juntas.
+torch==2.11.0+cu128
+torchaudio==2.11.0+cu128
+qwen-tts==0.1.1
+faster-whisper==1.2.1
+ctranslate2==4.9.2
+transformers==4.57.3
+accelerate==1.12.0
+librosa==1.0.1
+soundfile==0.14.0
+num2words==0.5.14
+numpy==2.5.5

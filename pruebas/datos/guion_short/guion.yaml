@@ -1,0 +1,25 @@
+# Guion de muestra de un video que es solo un short.
+etiquetas: [mapas, misterios, casa fantasma]
+dibujos:
+  casa: {p: "a small white house with a red roof on a green hill, empty scene without people", tipo: escena}
+  rio: {p: "a small blue river with green banks and tall grass, empty scene without people"}
+shorts:
+  - titulo: "Un mapa mostraba una CASA que nunca existió #historia"
+    descripcion: "¿Tú habrías descubierto la trampa?"
+    gancho: "UNA CASA FANTASMA"
+    planos:
+      - {t: "Un mapa del gobierno mostraba una casa", im: casa}
+      - {t: "que nunca existió.", im: rio, misterio: abre}
+      - {t: "Los topógrafos la midieron tres veces junto al río.", plano: cuenta, a: 3}
+      - {t: "Siempre en el mismo punto.", plano: mapa, centro: [-74, 4], ancho: 20}
+      - {t: "Pero allí solo había pasto.", im: rio, titulo: "SOLO PASTO"}
+      - {t: "Ningún vecino recordaba esa casa.", plano: fichas, fichas: ["0 VECINOS"]}
+      - {t: "Tampoco había ruinas ni cimientos.", im: rio, titulo: "SIN RUINAS"}
+      - {t: "Los mapas se copiaban a mano,", im: casa}
+      - {t: "y un copista puede equivocarse.", im: rio}
+      - {t: "Pero no inventar un edificio entero", im: casa}
+      - {t: "en cuatro mapas distintos.", plano: cuenta, a: 4}
+      - {t: "Años después apareció una carta del cartógrafo.", im: rio, titulo: "UNA CARTA"}
+      - {t: "La casa era una trampa para descubrir quién copiaba su mapa.", im: casa, titulo: "UNA TRAMPA", misterio: responde}
+      - {t: "Y así el gobierno publicó", im: rio}
+      - {t: "una casa que nunca existió.", im: casa}

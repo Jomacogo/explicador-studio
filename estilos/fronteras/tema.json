@@ -1,0 +1,62 @@
+{
+ "nombre": "fronteras",
+ "titulo": "Fronteras",
+ "fuente": "Oswald",
+ "fuente_archivo": "Oswald.ttf",
+ "fuente_pesos": "200 700",
+ "peso": 700,
+ "colores": {
+  "beige": "#ecd9b0",
+  "azul": "#2c4373",
+  "rojo": "#b3203f",
+  "mostaza": "#cfae49",
+  "oliva": "#62834f",
+  "terra": "#a4602f",
+  "noche": "#1b2644",
+  "blanco": "#fbf7ee",
+  "mar": "#5fa9c9",
+  "tierra": "#e6cf9b",
+  "oro": "#f2c230",
+  "tacha": "#e0161f",
+  "bronce": "#b98335",
+  "sello": "#b3203f"
+ },
+ "fondos": {
+  "beige": "light beige",
+  "azul": "navy blue",
+  "rojo": "crimson red",
+  "mostaza": "mustard yellow",
+  "oliva": "olive green",
+  "terra": "terracotta brown",
+  "noche": "very dark navy blue"
+ },
+ "rotacion": [
+  "beige",
+  "azul",
+  "mostaza",
+  "rojo",
+  "oliva",
+  "beige",
+  "terra",
+  "noche"
+ ],
+ "estilo": "Flat 2D stick-figure cartoon in exactly the same drawing style as the reference images: thin black stick arms and legs, round simple heads with dot eyes, thick even black outlines, flat solid colors, no shading, no gradients, no texture. Plain solid {c} background{v}. No text, no letters, no numbers, no signature.",
+ "narrador": "The same man as in the first reference image: round white head, round black glasses, brown leather jacket with zippers, white hands. He is cut off at the waist by the bottom edge of the image.",
+ "ref_narrador": [
+  "a1"
+ ],
+ "ref_defecto": [
+  "a188",
+  "a149"
+ ],
+ "voz": "fronteras_documental",
+ "volumen_musica": 0.1,
+ "palabras_largo": [
+  950,
+  1150
+ ],
+ "miniatura": {
+  "plantilla": "pegatinas",
+  "fuente": "LilitaOne.ttf"
+ }
+}

@@ -1,0 +1,33 @@
+# Las pruebas que no usan tarjeta gráfica ni Claude.
+name: Pruebas
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: interfaz/package-lock.json
+      - uses: astral-sh/setup-uv@v6
+      - name: Compilar la interfaz
+        working-directory: interfaz
+        run: npm ci && npm run build
+      - name: Preparar el entorno
+        run: |
+          uv sync --frozen
+          uv run playwright install chromium
+          choco install ffmpeg -y --no-progress
+      - name: Pruebas
+        run: uv run pytest -q -p no:cacheprovider

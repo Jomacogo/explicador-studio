@@ -1,0 +1,79 @@
+{
+ "nombre": "codigo",
+ "titulo": "Código",
+ "fuente": "Montserrat",
+ "fuente_archivo": "Montserrat.ttf",
+ "fuente_pesos": "100 900",
+ "peso": 900,
+ "colores": {
+  "crema": "#f1e6cf",
+  "verde": "#1f5b47",
+  "noche": "#141c30",
+  "vino": "#7c1f2d",
+  "grafito": "#2b2d33",
+  "arena": "#d3b77c",
+  "pizarra": "#4a6076",
+  "blanco": "#fbf7ee",
+  "azul": "#27486f",
+  "rojo": "#a8242f",
+  "mar": "#6f9fb5",
+  "tierra": "#e8d6ab",
+  "oro": "#edb92e",
+  "tacha": "#d32027",
+  "bronce": "#b98335",
+  "sello": "#1f5b47"
+ },
+ "fondos": {
+  "crema": "light cream",
+  "verde": "dark green",
+  "noche": "very dark navy blue",
+  "vino": "dark burgundy red",
+  "grafito": "dark charcoal gray",
+  "arena": "sand yellow",
+  "pizarra": "slate blue gray"
+ },
+ "rotacion": [
+  "crema",
+  "verde",
+  "noche",
+  "arena",
+  "vino",
+  "crema",
+  "pizarra",
+  "grafito"
+ ],
+ "estilo": "Flat 2D stick-figure cartoon in exactly the same drawing style as the reference images: thin black stick arms and legs, round simple heads with dot eyes, thick even black outlines, flat solid colors, no shading, no gradients, no texture. Plain solid {c} background{v}. No text, no letters, no numbers, no signature.",
+ "narrador": "The same old Roman philosopher as in the first reference image: big round white head, white curly beard, no hair on top, golden laurel leaves on his head, dark green toga over a cream tunic with a golden brooch, white cartoon hands. He is cut off at the waist by the bottom edge of the image.",
+ "ref_narrador": [
+  "sabio"
+ ],
+ "ref_defecto": [
+  "a188",
+  "a149"
+ ],
+ "voz": "codigo",
+ "ritmo_voz": {
+  "largo": {
+   "tempo": 0.92,
+   "frase": 0.48,
+   "coma": 0.22,
+   "parrafo": 0.65
+  },
+  "short": {
+   "tempo": 0.98,
+   "frase": 0.3,
+   "coma": 0.14,
+   "parrafo": 0.34
+  }
+ },
+ "volumen_musica": 0.1,
+ "palabras_largo": [
+  1500,
+  1750
+ ],
+ "miniatura": {
+  "plantilla": "palabra",
+  "fuente": "Anton-Regular.ttf",
+  "fuente_etiqueta": "Montserrat-ExtraBold.ttf"
+ }
+}

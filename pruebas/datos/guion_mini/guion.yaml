@@ -1,0 +1,20 @@
+titulo: Una casa en el mapa
+descripcion: "Prueba\n{CAPITULOS}"
+etiquetas: [prueba]
+dibujos:
+  casa: {p: "a small house on a hill", tipo: escena}
+largo:
+  - {t: "Esta es una casa pequeña en una colina.", im: casa, titulo: "CASA @una casa", cap: Inicio}
+  - {t: "Tenía diez ventanas de madera.", plano: cuenta, a: 10}
+  - {t: "Quedaba en el norte de Colombia.", plano: mapa, centro: [-74, 4], ancho: 20}
+shorts:
+  - titulo: Una casa
+    descripcion: "¿Viviste en una casa así?"
+    gancho: UNA CASA
+    planos:
+      - {t: "Una casa pequeña en una colina.", im: casa}
+      - {t: "Tenía diez ventanas.", plano: cuenta, a: 10}
+miniatura:
+  texto: ["UNA CASA"]
+  fondo: "a green hill with a small house under a blue sky"
+  personajes: []
