@@ -45,10 +45,10 @@ def test_sin_la_interfaz_compilada_no_arma_nada(tmp_path):
 
 def test_version_0_1_0():
     import json
-    assert tomllib.loads((RAIZ / "pyproject.toml").read_text("utf-8"))["project"]["version"] == "0.1.0"
+    assert tomllib.loads((RAIZ / "pyproject.toml").read_text("utf-8"))["project"]["version"] == "0.1.1"
     propia = next(p for p in tomllib.loads((RAIZ / "uv.lock").read_text("utf-8"))["package"] if p["name"] == "explicador-studio")
-    assert propia["version"] == "0.1.0"
-    assert json.loads((RAIZ / "interfaz" / "package.json").read_text("utf-8"))["version"] == "0.1.0"
+    assert propia["version"] == "0.1.1"
+    assert json.loads((RAIZ / "interfaz" / "package.json").read_text("utf-8"))["version"] == "0.1.1"
 
 
 def test_icono_con_todos_los_tamanos():

@@ -100,7 +100,7 @@ def test_lo_instalado_funciona_y_sabe_donde_vive(puesto):
                         "import app.servidor, sys; from motor import config; from app import VERSION, desinstalar; c = config.cargar();"
                         "print(c.programa); print(VERSION); print(desinstalar._dentro(sys._base_executable, c.programa))"],
                        cwd=puesto.programa, env=env, capture_output=True, text=True, encoding="utf-8", creationflags=OCULTO)
-    assert r.stdout.splitlines() == [str(puesto.raiz), "0.1.0", "False"], r.stderr   # Python queda fuera: se puede desinstalar
+    assert r.stdout.splitlines() == [str(puesto.raiz), "0.1.1", "False"], r.stderr   # Python queda fuera: se puede desinstalar
 
 
 def test_el_mismo_comando_actualiza(puesto, sitio):

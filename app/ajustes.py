@@ -1,6 +1,8 @@
 """Ajustes del programa en `<datos>/ajustes.json`: de qué trata el canal y lo que se propone para cada video nuevo."""
 from __future__ import annotations
 
+import threading
+
 from fastapi import APIRouter, Request
 from fastapi.responses import JSONResponse
 
@@ -38,13 +40,14 @@ def leer(cfg: Config) -> dict:
 
 def guardar(cfg: Config, **cambios) -> dict:
     from app.proyectos import validar_opciones
-    a = leer(cfg)
-    for k in POR_DEFECTO:
-        if cambios.get(k) is not None:
-            a[k] = cambios[k]
-    a["area_canal"] = str(a["area_canal"]).strip()[:MAX_AREA]
-    validar_opciones(a["duracion"], a["shorts"])
-    config.cambiar_ajustes(cfg.datos, lambda d: d.update(a))
+    a = {}
+
+    def aplicar(d: dict) -> None:   # con el archivo ya tomado: un cambio que llegó justo antes no se pierde
+        a.update({k: cambios[k] if cambios.get(k) is not None else d.get(k, v) for k, v in POR_DEFECTO.items()})
+        a["area_canal"] = str(a["area_canal"]).strip()[:MAX_AREA]
+        validar_opciones(a["duracion"], a["shorts"])
+        d.update(a)
+    config.cambiar_ajustes(cfg.datos, aplicar)
     return a
 
 
@@ -63,6 +66,7 @@ def completo(app) -> dict:
 
 
 router = APIRouter()
+_uno_a_la_vez = threading.Lock()   # dos cambios casi juntos (la voz y los dibujos) no se pisan
 
 
 @router.get("/api/ajustes")
@@ -73,6 +77,11 @@ def ver(request: Request):
 @router.put("/api/ajustes")
 def cambiar(request: Request, datos: dict):
     """Cualquier parte de los ajustes; si algo no vale, no se guarda nada."""
+    with _uno_a_la_vez:
+        return _cambiar(request, datos)
+
+
+def _cambiar(request: Request, datos: dict):
     s = request.app.state
     motor = {k: datos[k] for k in ("voz_modelo", "dibujos_calidad", "fotos_archivo") if datos.get(k) is not None}
     if motor.get("voz_modelo", "grande") not in perfiles.VOCES:

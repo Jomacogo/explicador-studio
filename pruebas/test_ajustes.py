@@ -1,5 +1,7 @@
 """Ajustes del programa, opciones de cada video y lo que la persona eligió o escribió a mano."""
 import json
+import time
+from concurrent.futures import ThreadPoolExecutor
 
 import pytest
 
@@ -18,6 +20,35 @@ def test_ajustes_por_defecto_y_guardados(tmp_path):
     assert ajustes.leer(cfg) == {"area_canal": "", "duracion": "medio", "shorts": 2}
     ajustes.guardar(cfg, area_canal="historia y mitos", otra="x")
     assert json.loads((cfg.datos / "ajustes.json").read_text("utf-8")) == {"area_canal": "historia y mitos", "duracion": "medio", "shorts": 2}
+
+
+def test_dos_cambios_casi_juntos_no_se_pisan(tmp_path, monkeypatch):
+    """Entre leer y escribir de un cambio entra otro entero: se quedan los dos."""
+    cfg, de_verdad = cfg_de_prueba(tmp_path), config.cambiar_ajustes
+
+    def con_otro_en_medio(datos, cambio):
+        monkeypatch.setattr(config, "cambiar_ajustes", de_verdad)
+        ajustes.guardar(cfg, duracion="corto")
+        return de_verdad(datos, cambio)
+    monkeypatch.setattr(config, "cambiar_ajustes", con_otro_en_medio)
+    assert ajustes.guardar(cfg, area_canal="ciencia") == {"area_canal": "ciencia", "duracion": "corto", "shorts": 2}
+    assert ajustes.leer(cfg) == {"area_canal": "ciencia", "duracion": "corto", "shorts": 2}
+
+
+def test_voz_y_dibujos_casi_juntos_no_se_pisan(tmp_path, monkeypatch):
+    c = cliente_de_prueba(tmp_path)
+    c.app.state.equipo = EQUIPO_4060
+    de_verdad = ajustes.completo
+
+    def lento(app):
+        d = de_verdad(app)
+        time.sleep(0.3)   # el otro pedido llega antes de que este escriba
+        return d
+    monkeypatch.setattr(ajustes, "completo", lento)
+    with ThreadPoolExecutor(2) as hilos:
+        r = list(hilos.map(lambda d: c.put("/api/ajustes", json=d).status_code, [{"voz_modelo": "pequena"}, {"dibujos_calidad": "media"}]))
+    d = de_verdad(c.app)
+    assert r == [200, 200] and (d["voz_modelo"], d["dibujos_calidad"]) == ("pequena", "media")
 
 
 def test_nuevo_aleatorio_con_opciones(tmp_path):
