@@ -28,7 +28,9 @@ def sitio(tmp_path_factory):
     r = subprocess.run([sys.executable, "herramientas/armar_version.py", "--salida", str(t / "v.zip"), "--dist", str(t / "dist"), "--sin-compilar"],
                        cwd=RAIZ, capture_output=True, creationflags=OCULTO)
     assert r.returncode == 0, r.stderr.decode("utf-8", "replace")
-    archivos = {"/instalar.ps1": ((RAIZ / "instalar.ps1").read_bytes(), "text/plain; charset=utf-8"),
+    ps1 = (RAIZ / "instalar.ps1").read_bytes()
+    assert ps1.count(b"$minimoGB = 30") == 1   # la gente sí necesita 30 GB; aquí no se bajan los modelos y la máquina de GitHub tiene 23
+    archivos = {"/instalar.ps1": (ps1.replace(b"$minimoGB = 30", b"$minimoGB = 3"), "text/plain; charset=utf-8"),
                 "/v.zip": ((t / "v.zip").read_bytes(), "application/octet-stream"), "/roto.zip": (b"no es un zip", "application/octet-stream")}
 
     class H(http.server.BaseHTTPRequestHandler):
