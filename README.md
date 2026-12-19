@@ -62,7 +62,20 @@ No pide permisos de administrador. Si quieres leer antes lo que hace, está en [
 $env:EXPLICADOR_INSTALAR_EN = 'D:\ExplicadorStudio'
 ```
 
-**Para actualizar**, cierra el programa con «Salir» y corre el mismo comando. Conserva los modelos y los videos.
+## Volver a abrirlo
+
+El comando es solo para instalar. Después, ábrelo como cualquier programa:
+
+- **En el escritorio:** doble clic en «Explicador Studio».
+- **En el menú Inicio:** escribe «Explicador Studio» y dale Enter.
+
+Si cierras la ventana mientras hace un video, el trabajo sigue: ábrelo otra vez y vuelves a verlo. Para apagarlo del todo
+usa «Salir», abajo a la izquierda.
+
+¿Borraste los accesos directos? Corre otra vez el comando de instalar: los vuelve a crear y conserva los modelos y los
+videos. Si lo tenías en otra unidad, escribe antes la línea de `EXPLICADOR_INSTALAR_EN`.
+
+**Para actualizar**, ciérralo con «Salir» y corre el mismo comando. También conserva los modelos y los videos.
 
 ## La primera vez
 
